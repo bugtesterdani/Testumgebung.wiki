@@ -4,15 +4,15 @@ Prüfstand: 13.10.2026. Binärstand: MSIX 1.0.13.3. Die Version einer NuGet-Komp
 
 ## Dateien für die genaue Auswertung
 
-- [Alle eigenen Projekte](https://github.com/bugtesterdani/Testumgebung/blob/c2893f27e52f03f5e23c1b38cf9c2ca8582cd593/docs/licensing/projects.csv)
-- [NuGet-Versionen, Lizenzen und Verwendungsorte](https://github.com/bugtesterdani/Testumgebung/blob/c2893f27e52f03f5e23c1b38cf9c2ca8582cd593/docs/licensing/nuget.csv)
-- [Jede ausgelieferte Binär-/Bibliotheksdatei](https://github.com/bugtesterdani/Testumgebung/blob/c2893f27e52f03f5e23c1b38cf9c2ca8582cd593/docs/licensing/binaries.csv)
-- [Prüfsummen aller Lizenz- und Hinweisdateien](https://github.com/bugtesterdani/Testumgebung/blob/c2893f27e52f03f5e23c1b38cf9c2ca8582cd593/docs/licensing/license-files.csv)
-- [Aufgelöste NuGet-Abhängigkeitskanten je Projekt/Framework](https://github.com/bugtesterdani/Testumgebung/blob/c2893f27e52f03f5e23c1b38cf9c2ca8582cd593/docs/licensing/dependency-edges.csv)
-- [Werkzeuge, Laufzeiten und native Bestandteile](https://github.com/bugtesterdani/Testumgebung/blob/c2893f27e52f03f5e23c1b38cf9c2ca8582cd593/docs/licensing/tools.csv)
-- [In pip eingebettete Pakete](https://github.com/bugtesterdani/Testumgebung/blob/c2893f27e52f03f5e23c1b38cf9c2ca8582cd593/docs/licensing/pip-vendors.csv)
-- [Externe Treiber und DLLs](https://github.com/bugtesterdani/Testumgebung/blob/c2893f27e52f03f5e23c1b38cf9c2ca8582cd593/docs/licensing/external.csv)
-- [Vollständige Rohdaten und Release-Manifeste](https://github.com/bugtesterdani/Testumgebung/blob/c2893f27e52f03f5e23c1b38cf9c2ca8582cd593/docs/licensing/inventory.json)
+- [Alle eigenen Projekte](https://github.com/bugtesterdani/Testumgebung/blob/76e8f3ef7c34d2244df228ac45ece1d97aaeeb75/docs/licensing/projects.csv)
+- [NuGet-Versionen, Lizenzen und Verwendungsorte](https://github.com/bugtesterdani/Testumgebung/blob/76e8f3ef7c34d2244df228ac45ece1d97aaeeb75/docs/licensing/nuget.csv)
+- [Jede ausgelieferte Binär-/Bibliotheksdatei](https://github.com/bugtesterdani/Testumgebung/blob/76e8f3ef7c34d2244df228ac45ece1d97aaeeb75/docs/licensing/binaries.csv)
+- [Prüfsummen aller Lizenz- und Hinweisdateien](https://github.com/bugtesterdani/Testumgebung/blob/76e8f3ef7c34d2244df228ac45ece1d97aaeeb75/docs/licensing/license-files.csv)
+- [Aufgelöste NuGet-Abhängigkeitskanten je Projekt/Framework](https://github.com/bugtesterdani/Testumgebung/blob/76e8f3ef7c34d2244df228ac45ece1d97aaeeb75/docs/licensing/dependency-edges.csv)
+- [Werkzeuge, Laufzeiten und native Bestandteile](https://github.com/bugtesterdani/Testumgebung/blob/76e8f3ef7c34d2244df228ac45ece1d97aaeeb75/docs/licensing/tools.csv)
+- [In pip eingebettete Pakete](https://github.com/bugtesterdani/Testumgebung/blob/76e8f3ef7c34d2244df228ac45ece1d97aaeeb75/docs/licensing/pip-vendors.csv)
+- [Externe Treiber und DLLs](https://github.com/bugtesterdani/Testumgebung/blob/76e8f3ef7c34d2244df228ac45ece1d97aaeeb75/docs/licensing/external.csv)
+- [Vollständige Rohdaten und Release-Manifeste](https://github.com/bugtesterdani/Testumgebung/blob/76e8f3ef7c34d2244df228ac45ece1d97aaeeb75/docs/licensing/inventory.json)
 
 Die CSV-Dateien verwenden UTF-8 mit BOM und lassen sich in Excel importieren. `binaries.csv` enthält auch 945 statische `.a`-Bibliotheken; die 2106 Zeilen sind keine 2.104 unabhängigen Produkte. Mehrfach kopierte .NET-Worker-Dateien und Kit-Aliasprogramme sind absichtlich enthalten.
 
@@ -100,8 +100,8 @@ Die vollständigen Projektverweise und umgekehrten Verwendungsorte stehen in `pr
 | OPCFoundation.NetStandard.Opc.Ua.Core | 1.5.378.182 | MIT | . |
 | OPCFoundation.NetStandard.Opc.Ua.Security.Certificates | 1.5.378.182 | MIT | . |
 | OPCFoundation.NetStandard.Opc.Ua.Types | 1.5.378.182 | MIT | . |
-| runtimepack.Microsoft.NETCore.App.Runtime.win-x64 | 10.0.12 | MIT | ., ., ., workers/csharp, workers/native |
-| runtimepack.Microsoft.WindowsDesktop.App.Runtime.win-x64 | 10.0.12 | MIT | . |
+| runtimepack.Microsoft.NETCore.App.Runtime.win-x64 | 10.0.12 | MIT plus Microsoft .NET Library / Windows SDK terms; see per-file attribution | ., ., ., workers/csharp, workers/native |
+| runtimepack.Microsoft.WindowsDesktop.App.Runtime.win-x64 | 10.0.12 | MIT plus Microsoft .NET Library / Windows SDK terms; see per-file attribution | . |
 | SQLitePCLRaw.bundle_e_sqlite3 | 2.1.12 | Apache-2.0 | . |
 | SQLitePCLRaw.core | 2.1.12 | Apache-2.0 | . |
 | SQLitePCLRaw.lib.e_sqlite3 | 2.1.12 | Apache-2.0 | . |
@@ -228,4 +228,4 @@ Numerische Versionen werden nur genannt, wenn sie im Paket, im Quellarchiv, in e
 
 Manche EXEs sind Alias-Launcher ohne eigene Versionsressource. Bei GNU-Utilities, Headern und statischen Bibliotheken beruht die Komponentenzuordnung auf dem unveränderten Kit und seinen Quellen; solche Zuordnungen sind in `attribution_evidence` als abgeleitet markiert. Die genaue Unterlizenz wird durch die Originaltexte und Quellkopfzeilen bestimmt, nicht durch den allgemeinen Kit-Namen.
 
-Historische lokale Bundles 1.0.0.0 bis 1.0.12.0 wurden hinsichtlich ihrer vorhandenen Versionen erfasst, aber nicht alle erneut bis zur letzten Datei inventarisiert. Die genaue Dateiliste gilt für das aktuelle GitHub-MSIX 1.0.12.3. Frühere Veröffentlichungen erhalten fehlende Lizenztexte nicht rückwirkend.
+Historische lokale Bundles 1.0.0.0 bis 1.0.12.0 wurden hinsichtlich ihrer vorhandenen Versionen erfasst, aber nicht alle erneut bis zur letzten Datei inventarisiert. Die genaue Dateiliste gilt für den oben genannten inventarisierten MSIX-Stand. Frühere Veröffentlichungen erhalten fehlende Lizenztexte nicht rückwirkend.
