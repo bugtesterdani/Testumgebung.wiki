@@ -4,15 +4,15 @@ Prüfstand: 13.10.2026. Binärstand: GitHub-MSIX 1.0.12.3; Quellstand `dcf2a33`.
 
 ## Dateien für die genaue Auswertung
 
-- [Alle eigenen Projekte](https://github.com/bugtesterdani/Testumgebung/blob/625d52a640fada841fe385f2b6b3ccbe16c5f9a8/docs/licensing/projects.csv)
-- [NuGet-Versionen, Lizenzen und Verwendungsorte](https://github.com/bugtesterdani/Testumgebung/blob/625d52a640fada841fe385f2b6b3ccbe16c5f9a8/docs/licensing/nuget.csv)
-- [Jede ausgelieferte Binär-/Bibliotheksdatei](https://github.com/bugtesterdani/Testumgebung/blob/625d52a640fada841fe385f2b6b3ccbe16c5f9a8/docs/licensing/binaries.csv)
-- [Prüfsummen aller Lizenz- und Hinweisdateien](https://github.com/bugtesterdani/Testumgebung/blob/625d52a640fada841fe385f2b6b3ccbe16c5f9a8/docs/licensing/license-files.csv)
-- [Aufgelöste NuGet-Abhängigkeitskanten je Projekt/Framework](https://github.com/bugtesterdani/Testumgebung/blob/625d52a640fada841fe385f2b6b3ccbe16c5f9a8/docs/licensing/dependency-edges.csv)
-- [Werkzeuge, Laufzeiten und native Bestandteile](https://github.com/bugtesterdani/Testumgebung/blob/625d52a640fada841fe385f2b6b3ccbe16c5f9a8/docs/licensing/tools.csv)
-- [In pip eingebettete Pakete](https://github.com/bugtesterdani/Testumgebung/blob/625d52a640fada841fe385f2b6b3ccbe16c5f9a8/docs/licensing/pip-vendors.csv)
-- [Externe Treiber und DLLs](https://github.com/bugtesterdani/Testumgebung/blob/625d52a640fada841fe385f2b6b3ccbe16c5f9a8/docs/licensing/external.csv)
-- [Vollständige Rohdaten und Release-Manifeste](https://github.com/bugtesterdani/Testumgebung/blob/625d52a640fada841fe385f2b6b3ccbe16c5f9a8/docs/licensing/inventory.json)
+- [Alle eigenen Projekte](https://github.com/bugtesterdani/Testumgebung/blob/c861ca5dc7db3a65d23c685902ac7a54e9e1b859/docs/licensing/projects.csv)
+- [NuGet-Versionen, Lizenzen und Verwendungsorte](https://github.com/bugtesterdani/Testumgebung/blob/c861ca5dc7db3a65d23c685902ac7a54e9e1b859/docs/licensing/nuget.csv)
+- [Jede ausgelieferte Binär-/Bibliotheksdatei](https://github.com/bugtesterdani/Testumgebung/blob/c861ca5dc7db3a65d23c685902ac7a54e9e1b859/docs/licensing/binaries.csv)
+- [Prüfsummen aller Lizenz- und Hinweisdateien](https://github.com/bugtesterdani/Testumgebung/blob/c861ca5dc7db3a65d23c685902ac7a54e9e1b859/docs/licensing/license-files.csv)
+- [Aufgelöste NuGet-Abhängigkeitskanten je Projekt/Framework](https://github.com/bugtesterdani/Testumgebung/blob/c861ca5dc7db3a65d23c685902ac7a54e9e1b859/docs/licensing/dependency-edges.csv)
+- [Werkzeuge, Laufzeiten und native Bestandteile](https://github.com/bugtesterdani/Testumgebung/blob/c861ca5dc7db3a65d23c685902ac7a54e9e1b859/docs/licensing/tools.csv)
+- [In pip eingebettete Pakete](https://github.com/bugtesterdani/Testumgebung/blob/c861ca5dc7db3a65d23c685902ac7a54e9e1b859/docs/licensing/pip-vendors.csv)
+- [Externe Treiber und DLLs](https://github.com/bugtesterdani/Testumgebung/blob/c861ca5dc7db3a65d23c685902ac7a54e9e1b859/docs/licensing/external.csv)
+- [Vollständige Rohdaten und Release-Manifeste](https://github.com/bugtesterdani/Testumgebung/blob/c861ca5dc7db3a65d23c685902ac7a54e9e1b859/docs/licensing/inventory.json)
 
 Die CSV-Dateien verwenden UTF-8 mit BOM und lassen sich in Excel importieren. `binaries.csv` enthält auch 945 statische `.a`-Bibliotheken; die 2.104 Zeilen sind keine 2.104 unabhängigen Produkte. Mehrfach kopierte .NET-Worker-Dateien und Kit-Aliasprogramme sind absichtlich enthalten.
 
