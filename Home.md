@@ -38,6 +38,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Handbuch: Eigene C#-DLLs einbinden](https://github.com/bugtesterdani/Testumgebung/wiki/handbuch-csharp-dll)
 - [Installation und Pilotbetrieb](https://github.com/bugtesterdani/Testumgebung/wiki/installation)
 - [Vollständiges Abhängigkeitsinventar](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--inventar)
+- [Maßnahmen und Nachprüfung der Lizenzbefunde](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--massnahmen)
 - [Lizenz-, Urheberrechts- und Veröffentlichungsprüfung](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--pruefbericht)
 - [MSIX-Bundle erstellen und installieren](https://github.com/bugtesterdani/Testumgebung/wiki/msix-release)
 - [Abnahmeprotokoll Pilotstation (Etappe 11)](https://github.com/bugtesterdani/Testumgebung/wiki/pilot--abnahmeprotokoll)
