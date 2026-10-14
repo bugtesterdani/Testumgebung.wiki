@@ -4,15 +4,15 @@ Prüfstand: 13.10.2026. Binärstand: MSIX 1.0.13.3. Die Version einer NuGet-Komp
 
 ## Dateien für die genaue Auswertung
 
-- [Alle eigenen Projekte](https://github.com/bugtesterdani/Testumgebung/blob/8d6758afd2f11c2187a3eaac558415ba337b9e57/docs/licensing/projects.csv)
-- [NuGet-Versionen, Lizenzen und Verwendungsorte](https://github.com/bugtesterdani/Testumgebung/blob/8d6758afd2f11c2187a3eaac558415ba337b9e57/docs/licensing/nuget.csv)
-- [Jede ausgelieferte Binär-/Bibliotheksdatei](https://github.com/bugtesterdani/Testumgebung/blob/8d6758afd2f11c2187a3eaac558415ba337b9e57/docs/licensing/binaries.csv)
-- [Prüfsummen aller Lizenz- und Hinweisdateien](https://github.com/bugtesterdani/Testumgebung/blob/8d6758afd2f11c2187a3eaac558415ba337b9e57/docs/licensing/license-files.csv)
-- [Aufgelöste NuGet-Abhängigkeitskanten je Projekt/Framework](https://github.com/bugtesterdani/Testumgebung/blob/8d6758afd2f11c2187a3eaac558415ba337b9e57/docs/licensing/dependency-edges.csv)
-- [Werkzeuge, Laufzeiten und native Bestandteile](https://github.com/bugtesterdani/Testumgebung/blob/8d6758afd2f11c2187a3eaac558415ba337b9e57/docs/licensing/tools.csv)
-- [In pip eingebettete Pakete](https://github.com/bugtesterdani/Testumgebung/blob/8d6758afd2f11c2187a3eaac558415ba337b9e57/docs/licensing/pip-vendors.csv)
-- [Externe Treiber und DLLs](https://github.com/bugtesterdani/Testumgebung/blob/8d6758afd2f11c2187a3eaac558415ba337b9e57/docs/licensing/external.csv)
-- [Vollständige Rohdaten und Release-Manifeste](https://github.com/bugtesterdani/Testumgebung/blob/8d6758afd2f11c2187a3eaac558415ba337b9e57/docs/licensing/inventory.json)
+- [Alle eigenen Projekte](https://github.com/bugtesterdani/Testumgebung/blob/e6460052e931268d284b6d65bbbc3d7d58b1e75f/docs/licensing/projects.csv)
+- [NuGet-Versionen, Lizenzen und Verwendungsorte](https://github.com/bugtesterdani/Testumgebung/blob/e6460052e931268d284b6d65bbbc3d7d58b1e75f/docs/licensing/nuget.csv)
+- [Jede ausgelieferte Binär-/Bibliotheksdatei](https://github.com/bugtesterdani/Testumgebung/blob/e6460052e931268d284b6d65bbbc3d7d58b1e75f/docs/licensing/binaries.csv)
+- [Prüfsummen aller Lizenz- und Hinweisdateien](https://github.com/bugtesterdani/Testumgebung/blob/e6460052e931268d284b6d65bbbc3d7d58b1e75f/docs/licensing/license-files.csv)
+- [Aufgelöste NuGet-Abhängigkeitskanten je Projekt/Framework](https://github.com/bugtesterdani/Testumgebung/blob/e6460052e931268d284b6d65bbbc3d7d58b1e75f/docs/licensing/dependency-edges.csv)
+- [Werkzeuge, Laufzeiten und native Bestandteile](https://github.com/bugtesterdani/Testumgebung/blob/e6460052e931268d284b6d65bbbc3d7d58b1e75f/docs/licensing/tools.csv)
+- [In pip eingebettete Pakete](https://github.com/bugtesterdani/Testumgebung/blob/e6460052e931268d284b6d65bbbc3d7d58b1e75f/docs/licensing/pip-vendors.csv)
+- [Externe Treiber und DLLs](https://github.com/bugtesterdani/Testumgebung/blob/e6460052e931268d284b6d65bbbc3d7d58b1e75f/docs/licensing/external.csv)
+- [Vollständige Rohdaten und Release-Manifeste](https://github.com/bugtesterdani/Testumgebung/blob/e6460052e931268d284b6d65bbbc3d7d58b1e75f/docs/licensing/inventory.json)
 
 Die CSV-Dateien verwenden UTF-8 mit BOM und lassen sich in Excel importieren. `binaries.csv` enthält auch 945 statische `.a`-Bibliotheken; die 2106 Zeilen sind keine 2.104 unabhängigen Produkte. Mehrfach kopierte .NET-Worker-Dateien und Kit-Aliasprogramme sind absichtlich enthalten.
 
@@ -229,3 +229,8 @@ Numerische Versionen werden nur genannt, wenn sie im Paket, im Quellarchiv, in e
 Manche EXEs sind Alias-Launcher ohne eigene Versionsressource. Bei GNU-Utilities, Headern und statischen Bibliotheken beruht die Komponentenzuordnung auf dem unveränderten Kit und seinen Quellen; solche Zuordnungen sind in `attribution_evidence` als abgeleitet markiert. Die genaue Unterlizenz wird durch die Originaltexte und Quellkopfzeilen bestimmt, nicht durch den allgemeinen Kit-Namen.
 
 Historische lokale Bundles 1.0.0.0 bis 1.0.12.0 wurden hinsichtlich ihrer vorhandenen Versionen erfasst, aber nicht alle erneut bis zur letzten Datei inventarisiert. Die genaue Dateiliste gilt für den oben genannten inventarisierten MSIX-Stand. Frühere Veröffentlichungen erhalten fehlende Lizenztexte nicht rückwirkend.
+
+
+## Ergänzung: Doxygen für die Code-Dokumentation
+
+Doxygen 1.18.0, GNU GPL Version 2 mit ausdrücklicher Ausnahme der erzeugten Dokumente: `build/doxygen.ps1`, lokal und GitHub Actions; Cache `artifacts/tools/doxygen/1.18.0`. Kein Bestandteil des MSIX. [Lizenz und Herkunft](https://github.com/bugtesterdani/Testumgebung/blob/e6460052e931268d284b6d65bbbc3d7d58b1e75f/licenses/third-party/doxygen/1.18.0/NOTICE.md). Die Ergänzung ändert nicht den oben genannten historischen Binärprüfstand.
