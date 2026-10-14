@@ -51,5 +51,6 @@
 - [Mitgelieferter C++-Compiler und GDB](https://github.com/bugtesterdani/Testumgebung/wiki/portable-cpp-toolchain)
 - [Portable Python-Laufzeit](https://github.com/bugtesterdani/Testumgebung/wiki/portable-python)
 - [Releases über GitHub-Issues und Pull Requests](https://github.com/bugtesterdani/Testumgebung/wiki/release-ablauf)
+- [Sicherheitsprüfung und .NET-Laufzeit](https://github.com/bugtesterdani/Testumgebung/wiki/sicherheitsupdate-dotnet)
 - [Testabdeckung und Wartbarkeit messen](https://github.com/bugtesterdani/Testumgebung/wiki/testabdeckung-und-wartbarkeit)
 - [Zwei Prüfplätze mit gemeinsamem Fertigungsauftrag](https://github.com/bugtesterdani/Testumgebung/wiki/zwei-pruefplaetze)
