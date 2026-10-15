@@ -30,6 +30,7 @@
 - [Dynamische COM-Ports und Netzwerkverbindungen](https://github.com/bugtesterdani/Testumgebung/wiki/dynamische-verbindungen)
 - [Eigene Geräte im Projekt](https://github.com/bugtesterdani/Testumgebung/wiki/eigene-geraete)
 - [Entra-Registrierung und Zugang einrichten](https://github.com/bugtesterdani/Testumgebung/wiki/entra-registrierung)
+- [Externe Programme, Python-Skripte und DLL-Main aufrufen](https://github.com/bugtesterdani/Testumgebung/wiki/externe-prozesse)
 - [Reale Geräte einbinden (Etappe 10)](https://github.com/bugtesterdani/Testumgebung/wiki/geraete)
 - [Vorbereitung der öffentlichen GitHub-Freigabe](https://github.com/bugtesterdani/Testumgebung/wiki/github-veroeffentlichung)
 - [GitHub, Wiki und automatische MSIX-Releases](https://github.com/bugtesterdani/Testumgebung/wiki/github)
