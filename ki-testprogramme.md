@@ -17,8 +17,8 @@ das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglic
 
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/a87baddef64c5ab2abd465377c3eac8589753982/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/a87baddef64c5ab2abd465377c3eac8589753982/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/382d370d32e2d2c83059a14815b0a825bcbdb60e/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/382d370d32e2d2c83059a14815b0a825bcbdb60e/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
@@ -303,6 +303,11 @@ Es führt den eingebetteten Code nicht aus, kompiliert ihn nicht und prüft wede
 Hardware, Einheiten noch vollständige fachliche Gleichwertigkeit. Dafür sind die
 obigen Abnahmeschritte notwendig. Das Werkzeug ist ein Entwicklerwerkzeug und
 benötigt außerhalb der installierten Software einen Quellcode-Checkout samt SDK.
+
+Weiter geht die [Kommandozeile](https://github.com/bugtesterdani/Testumgebung/wiki/kommandozeile) `testumgebung-cli`: `build` übersetzt
+zusätzlich alle CodeBlocks, `test` simuliert das Projekt mit Szenario-Dateien
+(`*.tsim.json`: Werkereingaben, Simulationswerte, erwartete Bewertungen) und schreibt
+einen JUnit-Bericht. Auch das ist Simulation und keine Hardware-Abnahme.
 
 ## Referenz aktualisieren
 

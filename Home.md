@@ -43,6 +43,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Handbuch: Eigene C#-DLLs einbinden](https://github.com/bugtesterdani/Testumgebung/wiki/handbuch-csharp-dll)
 - [Installation und Pilotbetrieb](https://github.com/bugtesterdani/Testumgebung/wiki/installation)
 - [KI-Anleitung: Alte Prüfprogramme in die Testumgebung übertragen](https://github.com/bugtesterdani/Testumgebung/wiki/ki-testprogramme)
+- [Kommandozeile: Prüfprogramme ohne Oberfläche prüfen, bauen und simulieren](https://github.com/bugtesterdani/Testumgebung/wiki/kommandozeile)
 - [Komplexitätsdurchsicht vom 13.10.2026](https://github.com/bugtesterdani/Testumgebung/wiki/komplexitaetsdurchsicht)
 - [Vollständiges Abhängigkeitsinventar](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--inventar)
 - [Maßnahmen und Nachprüfung der Lizenzbefunde](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--massnahmen)
