@@ -180,7 +180,7 @@ deaktivieren. Für Messwerkzeuge mit verlässlicher Aufräumregel gebunden verwe
 
 ## Mitgeliefertes Beispiel
 
-[prozess-python.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/e77476e93781137f31598d2fcce90dcf58256f3f/docs/beispiele/prozess-python.tproj.json) und [prozess-demo.py](https://github.com/bugtesterdani/Testumgebung/blob/e77476e93781137f31598d2fcce90dcf58256f3f/docs/beispiele/prozess-demo.py) zeigen einen Python-Aufruf pro Seriennummer ohne Hardwarezugriffe. Hauptvariable `SkriptDatei` vor dem Start auf den absoluten Pfad des Skripts setzen. `DemoExitcode = 0` ergibt PASS, andere Werte ergeben FAIL. **Auch im Simulationsmodus werden Prozessbausteine wirklich ausgeführt.** Daher nur bekannte Testprogramme verwenden.
+[prozess-python.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/dbfa0243504dbee3198af54a28348f7ebada202d/docs/beispiele/prozess-python.tproj.json) und [prozess-demo.py](https://github.com/bugtesterdani/Testumgebung/blob/dbfa0243504dbee3198af54a28348f7ebada202d/docs/beispiele/prozess-demo.py) zeigen einen Python-Aufruf pro Seriennummer ohne Hardwarezugriffe. Hauptvariable `SkriptDatei` vor dem Start auf den absoluten Pfad des Skripts setzen. `DemoExitcode = 0` ergibt PASS, andere Werte ergeben FAIL. **Auch im Simulationsmodus werden Prozessbausteine wirklich ausgeführt.** Daher nur bekannte Testprogramme verwenden.
 
 
 ## Dialoge ohne feste Pausen
@@ -222,3 +222,8 @@ Befehle oder reines EOF mit leerem Text und **stdin danach schließen**. Nach EO
 ist weiteres Senden ein Fehler. Senden und Signalerkennung sind NRESULT; erst
 explizite Mess-/Exitcodebewertung ergibt PASS oder FAIL. Timeouts und Werkerabbruch
 beenden gebundene Prozesse; unabhängige Prozesse bleiben bestehen.
+
+## Live-Ausgabe und Fortschritt
+
+Prozessausgabe, laufend geschriebene Logdateien und eigene Python-/C#-Meldungen können
+mit Status und Prozentwert angezeigt werden. [Anleitung und Regeln](https://github.com/bugtesterdani/Testumgebung/wiki/live-log-und-fortschritt).

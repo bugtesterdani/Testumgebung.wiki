@@ -17,8 +17,8 @@ das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglic
 
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/e77476e93781137f31598d2fcce90dcf58256f3f/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/e77476e93781137f31598d2fcce90dcf58256f3f/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/dbfa0243504dbee3198af54a28348f7ebada202d/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/dbfa0243504dbee3198af54a28348f7ebada202d/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
@@ -339,3 +339,8 @@ als `{{` und `}}` schreiben. Ausgabe wird je Stream bis zum Treffer verbraucht;
 wiederholtes Warten erkennt keine bereits konsumierte Meldung. Kein Sleep als
 Synchronisierung einbauen; eindeutige Programmsignale mit Timeout verwenden.
 Details und Grenzen: [Externe Prozesse](https://github.com/bugtesterdani/Testumgebung/wiki/externe-prozesse#dialoge-ohne-feste-pausen).
+
+## Live-Ausgabe und Fortschritt
+
+Prozessausgabe, laufend geschriebene Logdateien und eigene Python-/C#-Meldungen können
+mit Status und Prozentwert angezeigt werden. [Anleitung und Regeln](https://github.com/bugtesterdani/Testumgebung/wiki/live-log-und-fortschritt).
