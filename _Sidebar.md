@@ -50,6 +50,7 @@
 - [Lizenz-, Urheberrechts- und Veröffentlichungsprüfung](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--pruefbericht)
 - [MSIX-Bundle erstellen und installieren](https://github.com/bugtesterdani/Testumgebung/wiki/msix-release)
 - [Veröffentlichung, Lizenztexte und passende Quellen](https://github.com/bugtesterdani/Testumgebung/wiki/oeffentliche-veroeffentlichung)
+- [Schritte einer Gruppe parallel ausführen](https://github.com/bugtesterdani/Testumgebung/wiki/parallele-gruppen)
 - [Abnahmeprotokoll Pilotstation (Etappe 11)](https://github.com/bugtesterdani/Testumgebung/wiki/pilot--abnahmeprotokoll)
 - [Mitgelieferter C++-Compiler und GDB](https://github.com/bugtesterdani/Testumgebung/wiki/portable-cpp-toolchain)
 - [Portable Python-Laufzeit](https://github.com/bugtesterdani/Testumgebung/wiki/portable-python)
