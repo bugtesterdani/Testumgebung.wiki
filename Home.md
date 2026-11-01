@@ -21,6 +21,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [ADR 0016 – Run-Patch Teil 2 (Bibliotheksbausteine/Struktur) und OPC UA (Lesen/Schreiben/Methoden/Abos)](https://github.com/bugtesterdani/Testumgebung/wiki/adr--0016-run-patch-teil2-und-opc-ua)
 - [ADR 0017 – Quellcode-Debugger für Fremdsprachen (Zeilen-Stepping in CodeBlocks)](https://github.com/bugtesterdani/Testumgebung/wiki/adr--0017-quellcode-debugger-fremdsprachen)
 - [ADR 0018 – Eigener Auswahlablauf mit einem einzigen CodeBlock](https://github.com/bugtesterdani/Testumgebung/wiki/adr--0018-auswahl-per-codeblock)
+- [Elemente aktivieren und Haltepunkte konfigurieren](https://github.com/bugtesterdani/Testumgebung/wiki/aktivierung-und-haltepunkte)
 - [Quellcode und Schnittstellen](https://github.com/bugtesterdani/Testumgebung/wiki/api--index)
 - [Fertigungsauftrag → C#-Auswahl → Prüfsitzung](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-auftragsauswahl)
 - [Betriebsmodus, Diagnose und externe Laufzeitdateien](https://github.com/bugtesterdani/Testumgebung/wiki/betriebsmodus-und-laufzeit)
