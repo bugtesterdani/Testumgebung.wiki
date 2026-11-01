@@ -17,8 +17,8 @@ das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglic
 
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/e2532f33bd89a911d5cf37766abaeb71bd78db07/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/e2532f33bd89a911d5cf37766abaeb71bd78db07/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/667d77effb6196172f19823621daf0282274069f/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/667d77effb6196172f19823621daf0282274069f/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
