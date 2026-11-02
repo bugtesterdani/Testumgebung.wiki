@@ -49,6 +49,7 @@
 - [Maßnahmen und Nachprüfung der Lizenzbefunde](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--massnahmen)
 - [Microsoft-Vertriebsbedingungen: Prüfung für Testumgebung](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--microsoft-vertrieb)
 - [Lizenz-, Urheberrechts- und Veröffentlichungsprüfung](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--pruefbericht)
+- [Live-Gruppenergebnis](https://github.com/bugtesterdani/Testumgebung/wiki/live-gruppenergebnis)
 - [Live-Log und eigener Fortschritt](https://github.com/bugtesterdani/Testumgebung/wiki/live-log-und-fortschritt)
 - [MSIX-Bundle erstellen und installieren](https://github.com/bugtesterdani/Testumgebung/wiki/msix-release)
 - [Veröffentlichung, Lizenztexte und passende Quellen](https://github.com/bugtesterdani/Testumgebung/wiki/oeffentliche-veroeffentlichung)

@@ -17,8 +17,8 @@ das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglic
 
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/ebe31eafd4f2653b369af5d8130c5f2c2e2c7230/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/ebe31eafd4f2653b369af5d8130c5f2c2e2c7230/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/fd71b7adb845d2ad8f57fde609bf096e49ec00ac/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/fd71b7adb845d2ad8f57fde609bf096e49ec00ac/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
@@ -350,3 +350,14 @@ mit Status und Prozentwert angezeigt werden. [Anleitung und Regeln](https://gith
 Schritte und Gruppen können mit `disabled: true` übersprungen werden. Haltefilter
 für Ablaufkarten und Codezeilen sind konfigurierbar; Standard ist immer.
 [Bedienung, Ausdruckssprache und Trefferzahlen](https://github.com/bugtesterdani/Testumgebung/wiki/aktivierung-und-haltepunkte).
+
+
+### Live-Gruppenergebnis (ab 1.1.1)
+
+`GruppenErgebnis` ist eine implizite, schreibgeschützte String-Systemvariable
+je Gruppeninstanz. Nicht unter `variables` deklarieren und nicht beschreiben.
+Sie liest nur bereits übergebene Teilbewertungen (`NRESULT`, `PASS`, `FAIL`,
+`ERROR`); `../GruppenErgebnis` beginnt bei der Elterngruppe und respektiert
+Bausteingrenzen. In langen CodeBlocks für erneutes Lesen `Var<string>(...)`,
+`var(...)` oder `VarText(...)` verwenden. Ein Aufruf-Feld ist ein Schnappschuss.
+Details und Beispiele: [Live-Gruppenergebnis](https://github.com/bugtesterdani/Testumgebung/wiki/live-gruppenergebnis).
