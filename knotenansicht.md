@@ -4,7 +4,7 @@ Ab Version 1.2.0 im Ablaufeditor **Knotenansicht** einschalten. Das Prüfprogram
 wird als verbundener Graph dargestellt. Parameter, Variablen, Ausdrücke und
 Bibliotheksanschlüsse bleiben direkt in den Blöcken bearbeitbar.
 
-![Verbundene Blöcke auf der Arbeitsfläche](https://github.com/bugtesterdani/Testumgebung/raw/598252307a1f3df82787992db075ad6dc5bd5caf/docs/handbuch/bilder/18-knotenansicht.png)
+![Verbundene Blöcke auf der Arbeitsfläche](https://github.com/bugtesterdani/Testumgebung/raw/e67da58a40942a56ba598d2d08197fc3c95bf328/docs/handbuch/bilder/18-knotenansicht.png)
 
 ## Arbeitsfläche bewegen
 
@@ -54,7 +54,7 @@ Variablenbindungen und die Simulation prüfen.
 
 ## Im Graphen debuggen
 
-![Haltepunkt mit aktuellen Variablenwerten](https://github.com/bugtesterdani/Testumgebung/raw/598252307a1f3df82787992db075ad6dc5bd5caf/docs/handbuch/bilder/19-knoten-debugger.png)
+![Haltepunkt mit aktuellen Variablenwerten](https://github.com/bugtesterdani/Testumgebung/raw/e67da58a40942a56ba598d2d08197fc3c95bf328/docs/handbuch/bilder/19-knoten-debugger.png)
 
 Haltepunkte über den **○ / ●**-Knopf am oberen Rand des gewünschten Knotens
 setzen. Alternativ den Knoten auswählen und außerhalb von Eingabefeldern **F9**

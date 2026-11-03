@@ -12,7 +12,7 @@ In der **Prüfplatzkonfiguration** befindet sich der Abschnitt **Eigene Gerätep
 6. Für Ausgabegeräte im Feld **Sicherer Zustand** die Abschaltbefehle eintragen, beispielsweise `OUTP OFF`; ein Befehl pro Zeile. Die bestehende Geräteabschaltung verwendet diese Befehle. Ohne Abschaltbefehle meldet sie bei schreibbaren Kanälen einen nicht bestätigten sicheren Zustand.
 7. **Profile ins Projekt übernehmen** anklicken und die Projektdatei über die Projekt-Speicherfunktion speichern. Die Übernahme ist während einer laufenden Prüfung gesperrt.
 
-![Geräteprofil in der Prüfplatzkonfiguration](https://github.com/bugtesterdani/Testumgebung/raw/598252307a1f3df82787992db075ad6dc5bd5caf/docs/handbuch/bilder/15-eigene-geraete.png)
+![Geräteprofil in der Prüfplatzkonfiguration](https://github.com/bugtesterdani/Testumgebung/raw/e67da58a40942a56ba598d2d08197fc3c95bf328/docs/handbuch/bilder/15-eigene-geraete.png)
 
 Die Befehle in der Abbildung sind Beispiele. Welche Befehle ein konkretes Gerät benötigt, steht in dessen Kommunikationshandbuch. Es werden keine zusätzlichen Initialisierungs- oder Fehlerabfragen automatisch gesendet.
 
