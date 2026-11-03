@@ -17,8 +17,8 @@ das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglic
 
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/fd71b7adb845d2ad8f57fde609bf096e49ec00ac/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/fd71b7adb845d2ad8f57fde609bf096e49ec00ac/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/3830a9f9ce40281b8c9580a5c001715752c524b9/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/3830a9f9ce40281b8c9580a5c001715752c524b9/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
@@ -352,7 +352,7 @@ für Ablaufkarten und Codezeilen sind konfigurierbar; Standard ist immer.
 [Bedienung, Ausdruckssprache und Trefferzahlen](https://github.com/bugtesterdani/Testumgebung/wiki/aktivierung-und-haltepunkte).
 
 
-### Live-Gruppenergebnis (ab 1.1.1)
+### Live-Gruppenergebnis (ab 1.2.0)
 
 `GruppenErgebnis` ist eine implizite, schreibgeschützte String-Systemvariable
 je Gruppeninstanz. Nicht unter `variables` deklarieren und nicht beschreiben.
@@ -361,3 +361,18 @@ Sie liest nur bereits übergebene Teilbewertungen (`NRESULT`, `PASS`, `FAIL`,
 Bausteingrenzen. In langen CodeBlocks für erneutes Lesen `Var<string>(...)`,
 `var(...)` oder `VarText(...)` verwenden. Ein Aufruf-Feld ist ein Schnappschuss.
 Details und Beispiele: [Live-Gruppenergebnis](https://github.com/bugtesterdani/Testumgebung/wiki/live-gruppenergebnis).
+
+
+### Visueller Editor (ab 1.2.0)
+
+Die Blockansicht verwendet dasselbe Format und dieselbe Ausdruckssprache.
+Keine separaten visuellen Koordinaten oder Scratch-Dateien erzeugen. Eine
+Wenn/Dann/Sonst-Vorlage speichert eine lokale Entscheidung über einen
+`wert.setzen`-Schritt, dann zwei bedingte Gruppen. Änderungen am ursprünglichen
+Eingang im Dann-Zweig dürfen nicht den Sonst-Zweig nachträglich aktivieren.
+[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/3830a9f9ce40281b8c9580a5c001715752c524b9/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
+und [Bedienung](https://github.com/bugtesterdani/Testumgebung/wiki/visuelle-blockprogrammierung).
+
+Die [Knotenansicht](https://github.com/bugtesterdani/Testumgebung/wiki/knotenansicht) verwendet dieselben strukturierten Gruppen
+und Bausteine. Manuelles Verbinden verschiebt bestehende Knoten im Modell;
+Bildschirmpositionen und Zoom sind kein Bestandteil der Projektdatei.
