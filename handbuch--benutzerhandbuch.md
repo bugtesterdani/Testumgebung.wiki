@@ -109,7 +109,7 @@ Wenn eine Schaltfläche grau bleibt, zuerst prüfen: Ist ein Objekt gewählt? Is
 
 ## 4. Prüfen als Werker
 
-![Bild 1: Werkeransicht wartet auf den Fertigungsauftrag](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/01-werker.png)
+![Bild 1: Werkeransicht wartet auf den Fertigungsauftrag](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/01-werker.png)
 
 **Bild lesen:** Links steht die Ablaufübersicht. In der Mitte erscheinen die aktuelle Anweisung und das Auftragsfeld. Rechts stehen Bewertung und Messwerte. Unten liegt das Protokoll. Das Prüfprojekt kann Teile dieser Anzeige ausblenden oder anders anordnen.
 
@@ -156,7 +156,7 @@ fügt hinzu; **◈ Wert aus Blöcken** öffnet den eingebetteten Baukasten für
 Berechnungen und Bedingungen. Seitliche Einstellungsfelder entfallen in dieser Ansicht. Die [Anleitung zur visuellen Blockprogrammierung](https://github.com/bugtesterdani/Testumgebung/wiki/visuelle-blockprogrammierung)
 zeigt beide Ansichten mit Bildern und einem ausführbaren Beispiel.
 
-![Bild 2: Ablaufeditor mit Start, Loop und End](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/03-ablaufeditor.png)
+![Bild 2: Ablaufeditor mit Start, Loop und End](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/03-ablaufeditor.png)
 
 **Klassische Ansicht im Bild:** Links befinden sich die einfügbaren Bausteine. In der Mitte steht der Ablauf. Rechts bearbeiten Sie die Eigenschaften der Auswahl. Der Knopf **Projekt** zeigt die projektweiten Einstellungen und Hauptvariablen.
 
@@ -195,6 +195,10 @@ Die Palette ist scrollbar. **CodeBlock**, **Baustein** und **Gruppenbaustein** s
 
 Variablen besitzen einen Namen, Typ und Anfangswert. Namen sind groß-/kleinschreibungsabhängig: `Auftrag` und `auftrag` sind unterschiedlich. Untergruppen können äußere Variablen verwenden; `../Name` beginnt die Suche in der Elterngruppe.
 
+Im **Anweisungstext** einer **Werkerinteraktion** setzen `{Variable}` und `{Ausdruck}` die aktuellen Werte ein. Beispiel: `STM-Zielversion {ZielVersion}; STM sichtbar {ModulAnzahl}/5. {GewaehltesZip}`. Die Variablen müssen im Ordner des Schritts oder einer übergeordneten Gruppe erreichbar sein. Die Auswertung erfolgt bei jeder Anzeige erneut, auch in Wiederholungen und bei **Auf Antwort warten = aus**. Das gilt für Anweisung, Bild mit Bestätigung, Eingabe und Auswahl. Der gespeicherte Vorlagentext bleibt erhalten.
+
+Für sichtbare geschweifte Klammern `{{` und `}}` schreiben: `{{ZielVersion}}` zeigt wörtlich `{ZielVersion}`. Unbekannte Variablen oder ungültige Ausdrücke ergeben **ERROR**, bevor eine Aufforderung zur Bestätigung angezeigt wird. Vorhandene Texte mit wörtlichen Klammern entsprechend anpassen.
+
 Für das Bearbeiten dieser Variablen mindestens Version 1.0.4.0 verwenden. Dort werden Name, Typ und Startwert unmittelbar übernommen. Frühere Versionen konnten die Standardwerte behalten. Ungültige oder doppelte Namen und ein zum Typ unpassender Startwert werden weiterhin als Fehler angezeigt.
 
 Eine Gruppe kann Bedingungen, Wiederholungen, Ergebnisregeln und Ressourcenreservierungen besitzen. Die Exit-Gruppe ist für Aufräumschritte vorgesehen und wird auch beim Abbruch berücksichtigt. Nicht jede wichtige Abschaltung ausschließlich in einen gewöhnlichen letzten Prüfschritt legen.
@@ -215,7 +219,7 @@ return Measured(Spannung, 220.0, 240.0, "V");
 
 ### 6.2 Einen wiederverwendbaren Baustein erstellen
 
-![Bild 3: Bibliothek mit DLL-Aufruf und Auftrag-Eingang](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/04-dll-baustein.png)
+![Bild 3: Bibliothek mit DLL-Aufruf und Auftrag-Eingang](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/04-dll-baustein.png)
 
 1. In der Navigation **CodeBlocks** öffnen.
 2. **+ C#-Baustein** wählen und einen verständlichen Namen vergeben.
@@ -235,7 +239,7 @@ Ein Bibliotheksbaustein sieht seine Ports, nicht automatisch die äußeren Prüf
 
 ### 6.3 Den Bibliotheksbaustein im Ablauf verwenden
 
-![Bild 4: Baustein-Schritt im Ablaufeditor und Eingangsbinding](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/05-baustein-einfuegen.png)
+![Bild 4: Baustein-Schritt im Ablaufeditor und Eingangsbinding](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/05-baustein-einfuegen.png)
 
 **Die beiden Stellen unterscheiden:** Links in der Palette wird ein Aufrufschritt angelegt. Rechts unter **Baustein und Zuordnung** wird festgelegt, welcher vorhandene Bibliotheksbaustein aufgerufen wird.
 
@@ -304,7 +308,7 @@ Dafür benötigt der Bibliotheksbaustein den Eingang `Auftrag` und den String-Au
 
 ## 8. Auftragsauswahl vor dem Prüfprogramm
 
-![Bild 5: Auswahlmethoden und eigenes Auswahlprojekt](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/02-auftragsauswahl.png)
+![Bild 5: Auswahlmethoden und eigenes Auswahlprojekt](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/02-auftragsauswahl.png)
 
 **Bild lesen:** Links werden die Methoden aktiviert. Rechts liegt die Projektdatei des eigenen Auswahlablaufs. Unten prüft die Regel-Simulation einen Beispielscan. Die Simulation dieser Seite startet kein vollständiges Testprogramm.
 
@@ -337,7 +341,7 @@ Auswahlprojekt und Testprojekt haben getrennte DLL-Importe. Ein Import im Auswah
 
 ## 9. Prüfplätze und Geräte einrichten
 
-![Bild 6: Geräte, Ressourcen und Reservierungen](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/06-pruefplatz.png)
+![Bild 6: Geräte, Ressourcen und Reservierungen](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/06-pruefplatz.png)
 
 Ein Prüfprogramm verwendet abstrakte Ressourcennamen. Die Prüfplatzkonfiguration legt fest, welches reale oder simulierte Gerät und welcher Kanal dahinterstehen.
 
@@ -405,7 +409,7 @@ Alle neuen Protokolle sind direkt in der Software verfügbar. Die [Kommunikation
 
 ## 11. Simulation und Debugger
 
-![Bild 7: Debugger mit Ablauf, Befehlen und Variablen](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/10-debugger.png)
+![Bild 7: Debugger mit Ablauf, Befehlen und Variablen](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/10-debugger.png)
 
 1. Das richtige Projekt und den richtigen Prüfplatz wählen.
 2. Den Entwurf für die Simulation verwenden. Eine Simulation auf echten Geräten nicht mit einer Produktionsfreigabe gleichsetzen.
@@ -421,7 +425,7 @@ Ablauf-Haltepunkte liegen nach der Schrittausführung und vor der Bewertungsrüc
 
 ## 12. Testprogramme freigeben
 
-![Bild 8: Programmauswahl und Release-Verwaltung](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/08-releases.png)
+![Bild 8: Programmauswahl und Release-Verwaltung](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/08-releases.png)
 
 Die Seite **Releases** zeigt die Programme und deren Versionsstände. Die Werkeransicht benötigt keine Liste aller freigegebenen Programme; sie verwendet die Auftragsauswahl.
 
@@ -444,7 +448,7 @@ Die Programmversion in „Releases“ und die MSIX-Softwareversion haben untersc
 
 ## 13. Ergebnisse und Berichte
 
-![Bild 9: Einzelne Ergebnisdateien](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/09-ergebnisse.png)
+![Bild 9: Einzelne Ergebnisdateien](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/09-ergebnisse.png)
 
 1. **Ergebnisse** öffnen und den richtigen Ergebnisordner wählen.
 2. Aktualisieren und eine Datei auswählen.
@@ -453,7 +457,7 @@ Die Programmversion in „Releases“ und die MSIX-Softwareversion haben untersc
 
 Im Auftragsmodus muss jeder fertige Prüfling seiner eigenen Seriennummer zugeordnet sein. Ein Abbruch während einer noch unbeantworteten Seriennummernabfrage kann einen abgebrochenen Datensatz ohne Kennung erzeugen. Er gehört nicht automatisch zur zuvor geprüften Seriennummer.
 
-![Bild 10: Filter und Auswertung](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/12-auswertung.png)
+![Bild 10: Filter und Auswertung](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/12-auswertung.png)
 
 Unter **Auswertung** Datenquelle und Filter wählen, dann **Laden**. Zeitraum, Programm und Prüfplatz begrenzen die ausgewerteten Ergebnisse. CSV und PDF-Berichte sind über die zugehörigen Schaltflächen verfügbar. Eine leere Ansicht bedeutet, dass noch keine passenden Daten geladen wurden.
 
@@ -461,7 +465,7 @@ Kennzahlen wie Ausbeute und Prozessfähigkeit hängen von der Datenbasis ab. Vor
 
 ## 14. Kurven verwenden
 
-![Bild 11: Kurvenverwaltung](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/11-kurven.png)
+![Bild 11: Kurvenverwaltung](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/11-kurven.png)
 
 Die Seite **Kurven** dient dem Import und der Untersuchung von Kurvendaten. Im Ablauf können Kurven geladen, ausgegeben oder aufgenommen werden.
 
@@ -475,7 +479,7 @@ Eine Vorschau ist noch keine tatsächliche Kurvenausgabe am Gerät. Vor Hardware
 
 ## 15. Einstellungen, Sicherung und Betrieb
 
-![Bild 12: Ergebnisablage, Datenbank und Meldewege](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/07-einstellungen.png)
+![Bild 12: Ergebnisablage, Datenbank und Meldewege](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/07-einstellungen.png)
 
 In **Einstellungen** den Ergebnisordner, Datenbank und benötigte Meldewege konfigurieren. Einstellungen können je Windows-Benutzer getrennt sein; beim Wechsel des Benutzerkontos daher Ablage und Releases kontrollieren.
 
@@ -487,7 +491,7 @@ In **Einstellungen** den Ergebnisordner, Datenbank und benötigte Meldewege konf
 
 Bei einem Datenbankausfall können Ergebnisse lokal in der Outbox verbleiben und später übertragen werden. Ein nicht erreichbarer Ergebnisordner kann zur Ablage im Wiederherstellungsordner führen. Solche Meldungen prüfen statt nur weiterzuklicken.
 
-![Bild 13: Systemprüfung und Sicherung](https://github.com/bugtesterdani/Testumgebung/raw/7da5f760eb6593ee19ec5aecd2ce7345d2760820/docs/handbuch/bilder/13-system.png)
+![Bild 13: Systemprüfung und Sicherung](https://github.com/bugtesterdani/Testumgebung/raw/80c501a702df92995187fa2e27b033118482ca4c/docs/handbuch/bilder/13-system.png)
 
 ### 15.1 Systemprüfung und Sicherung
 
