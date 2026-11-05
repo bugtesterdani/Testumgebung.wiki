@@ -25,7 +25,7 @@ Nach parallelen Zweigen zeigt ein gemeinsamer Knoten das Warten auf alle Zweige.
 Zusammenführungen liegen unter dem längsten Zweig. Das vereinfacht die Darstellung,
 ohne die Gruppen, Variablenbereiche oder Ausführungsregeln des Programms zu verändern.
 
-![Verbundene Blöcke auf der Arbeitsfläche](https://github.com/bugtesterdani/Testumgebung/raw/9ad329e65f83d8b8053414af9fa88addeb75a6b0/docs/handbuch/bilder/18-knotenansicht.png)
+![Verbundene Blöcke auf der Arbeitsfläche](https://github.com/bugtesterdani/Testumgebung/raw/f2be97aca01ac8758d774657ab3798f67d8ea73b/docs/handbuch/bilder/18-knotenansicht.png)
 
 ## Arbeitsfläche bewegen
 
@@ -75,7 +75,7 @@ Variablenbindungen und die Simulation prüfen.
 
 ## Im Graphen debuggen
 
-![Haltepunkt mit aktuellen Variablenwerten](https://github.com/bugtesterdani/Testumgebung/raw/9ad329e65f83d8b8053414af9fa88addeb75a6b0/docs/handbuch/bilder/19-knoten-debugger.png)
+![Haltepunkt mit aktuellen Variablenwerten](https://github.com/bugtesterdani/Testumgebung/raw/f2be97aca01ac8758d774657ab3798f67d8ea73b/docs/handbuch/bilder/19-knoten-debugger.png)
 
 Haltepunkte über den **○ / ●**-Knopf am oberen Rand des gewünschten Knotens
 setzen. Alternativ den Knoten auswählen und außerhalb von Eingabefeldern **F9**

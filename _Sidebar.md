@@ -53,6 +53,7 @@
 - [Lizenz-, Urheberrechts- und Veröffentlichungsprüfung](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--pruefbericht)
 - [Live-Gruppenergebnis](https://github.com/bugtesterdani/Testumgebung/wiki/live-gruppenergebnis)
 - [Live-Log und eigener Fortschritt](https://github.com/bugtesterdani/Testumgebung/wiki/live-log-und-fortschritt)
+- [Optionaler lokaler Benutzerlogin mit Passwort](https://github.com/bugtesterdani/Testumgebung/wiki/lokaler-passwortzugang)
 - [MSIX-Bundle erstellen und installieren](https://github.com/bugtesterdani/Testumgebung/wiki/msix-release)
 - [Veröffentlichung, Lizenztexte und passende Quellen](https://github.com/bugtesterdani/Testumgebung/wiki/oeffentliche-veroeffentlichung)
 - [Schritte einer Gruppe parallel ausführen](https://github.com/bugtesterdani/Testumgebung/wiki/parallele-gruppen)
