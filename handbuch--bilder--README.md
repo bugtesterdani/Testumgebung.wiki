@@ -31,3 +31,6 @@ manuellen Anschlüssen sowie ein tatsächlich pausierter Simulationslauf mit
 `Spannung = 12,5` nach der Zuweisung, vor Ergebnisweitergabe. Die Quelldateien
 liegen unter `artifacts/verification/graph-overview.png` und `graph-debug.png`.
 Es wurden keine realen Geräte angesprochen.
+
+
+`20-programmquellen.png` und `21-programmzuordnung.png`: Tatsächliches WPF-Fenster „Programmquellen & Versionen“ mit lokalem Testkatalog und Beispiel-URL `example.invalid`, erzeugt durch `DevelopmentWorkspaceTests.VerifyProgramSources`. Kein produktives Repository und keine produktive Datenbank wurden verwendet.

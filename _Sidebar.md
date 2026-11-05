@@ -62,5 +62,6 @@
 - [Releases über GitHub-Issues und Pull Requests](https://github.com/bugtesterdani/Testumgebung/wiki/release-ablauf)
 - [Sicherheitsprüfung und .NET-Laufzeit](https://github.com/bugtesterdani/Testumgebung/wiki/sicherheitsupdate-dotnet)
 - [Testabdeckung und Wartbarkeit messen](https://github.com/bugtesterdani/Testumgebung/wiki/testabdeckung-und-wartbarkeit)
+- [Versionierte Prüfprogramme mit Git und SVN](https://github.com/bugtesterdani/Testumgebung/wiki/versionierte-pruefprogramme)
 - [Visuelle Blockprogrammierung](https://github.com/bugtesterdani/Testumgebung/wiki/visuelle-blockprogrammierung)
 - [Zwei Prüfplätze mit gemeinsamem Fertigungsauftrag](https://github.com/bugtesterdani/Testumgebung/wiki/zwei-pruefplaetze)
