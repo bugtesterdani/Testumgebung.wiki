@@ -21,7 +21,7 @@ Für Prozentsatz `p` liegen die zusätzlichen Abbruchgrenzen bei `Untergrenze �
 
 ## Grenzkurven und vollständiger Zeitraum
 
-Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/2c65820593a3b3784a7d1770f13b6a6a452f1809/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
+Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/04ba16a4ba7603978306e9a4c8f3f2700728b4ea/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
 
 Jedes Grenzband muss den **gesamten eingestellten Zeitraum von 0 bis Messdauer** abdecken. Bei 10 s Messdauer muss die Grenzkurve bei 0 beginnen und mindestens bis 10 s reichen. Zwischen den Stützpunkten wird linear interpoliert; einzelne Punkte müssen nicht zu jedem Abfragetakt vorhanden sein. Ein zu spät beginnendes oder zu früh endendes Grenzband wird **vor der ersten Geräteabfrage** abgelehnt. Das gilt für jeden Kanal, auch wenn die Aufnahme wegen FAIL später früher endet. Es gibt keine stillschweigende Extrapolation.
 
@@ -72,4 +72,4 @@ Die vorhandenen Kurven-Speicheroptionen führen Messung und Grenzen zu Ergebnisd
 
 ## Direkt ladbares Beispiel
 
-[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/2c65820593a3b3784a7d1770f13b6a6a452f1809/docs/beispiele/grenzband-demo.tproj.json).
+[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/04ba16a4ba7603978306e9a4c8f3f2700728b4ea/docs/beispiele/grenzband-demo.tproj.json).
