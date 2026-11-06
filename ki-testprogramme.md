@@ -17,8 +17,8 @@ das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglic
 
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/c3a272784230b79f315be762991b2f664a7cdbe1/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/c3a272784230b79f315be762991b2f664a7cdbe1/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/d7c6df3b1ca5621661b62bff849d2ae4f271c714/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/d7c6df3b1ca5621661b62bff849d2ae4f271c714/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
@@ -370,7 +370,7 @@ Keine separaten visuellen Koordinaten oder Scratch-Dateien erzeugen. Eine
 Wenn/Dann/Sonst-Vorlage speichert eine lokale Entscheidung über einen
 `wert.setzen`-Schritt, dann zwei bedingte Gruppen. Änderungen am ursprünglichen
 Eingang im Dann-Zweig dürfen nicht den Sonst-Zweig nachträglich aktivieren.
-[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/c3a272784230b79f315be762991b2f664a7cdbe1/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
+[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/d7c6df3b1ca5621661b62bff849d2ae4f271c714/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
 und [Bedienung](https://github.com/bugtesterdani/Testumgebung/wiki/visuelle-blockprogrammierung).
 
 Die [Knotenansicht](https://github.com/bugtesterdani/Testumgebung/wiki/knotenansicht) verwendet dieselben strukturierten Gruppen

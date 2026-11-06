@@ -25,7 +25,15 @@ Nach parallelen Zweigen zeigt ein gemeinsamer Knoten das Warten auf alle Zweige.
 Zusammenführungen liegen unter dem längsten Zweig. Das vereinfacht die Darstellung,
 ohne die Gruppen, Variablenbereiche oder Ausführungsregeln des Programms zu verändern.
 
-![Verbundene Blöcke auf der Arbeitsfläche](https://github.com/bugtesterdani/Testumgebung/raw/c3a272784230b79f315be762991b2f664a7cdbe1/docs/handbuch/bilder/18-knotenansicht.png)
+![Verbundene Blöcke auf der Arbeitsfläche](https://github.com/bugtesterdani/Testumgebung/raw/d7c6df3b1ca5621661b62bff849d2ae4f271c714/docs/handbuch/bilder/18-knotenansicht.png)
+
+## Normale Gruppen mit Bedingungen
+
+Mehrere unmittelbar aufeinanderfolgende Gruppen mit Eintrittsbedingungen stehen ebenfalls nebeneinander. Beispiel: **Artikel == "1"** enthält die Prüfung mit Grenzen 4–6 V, **Artikel == "2"** die Prüfung mit Grenzen 8–12 V. Die sichtbare Verbindung **Nächste Bedingung** führt vom Ende einer Gruppe zur nächsten Bedingungsprüfung. Der folgende gemeinsame Schritt liegt unter der gesamten Reihe.
+
+Diese Anordnung verändert ausschließlich die Darstellung. Die Gruppen bleiben nacheinander ausgeführt; ihre Bedingungen werden weiterhin beim jeweiligen Eintritt geprüft. Treffen mehrere Bedingungen zu oder ändert eine Gruppe die Artikelvariable, können entsprechend mehrere Gruppen laufen. Eine echte parallele Ausführung entsteht ausschließlich durch die Einstellung **Parallel ausführen**.
+
+Eine einzelne bedingte Gruppe bleibt senkrecht angeordnet. Ein normaler Schritt zwischen bedingten Gruppen beendet die seitliche Reihe. Überspring- und Wiederholungslinien erhalten bei überlappenden Höhen getrennte seitliche Spuren; Kreuzungen mit anderen Verbindungen sind möglich. Nach manuellen Verschiebungen stellt **Ansicht → Automatisch anordnen** die neue Anordnung wieder her.
 
 ## Arbeitsfläche bewegen
 
@@ -75,7 +83,7 @@ Variablenbindungen und die Simulation prüfen.
 
 ## Im Graphen debuggen
 
-![Haltepunkt mit aktuellen Variablenwerten](https://github.com/bugtesterdani/Testumgebung/raw/c3a272784230b79f315be762991b2f664a7cdbe1/docs/handbuch/bilder/19-knoten-debugger.png)
+![Haltepunkt mit aktuellen Variablenwerten](https://github.com/bugtesterdani/Testumgebung/raw/d7c6df3b1ca5621661b62bff849d2ae4f271c714/docs/handbuch/bilder/19-knoten-debugger.png)
 
 Haltepunkte über den **○ / ●**-Knopf am oberen Rand des gewünschten Knotens
 setzen. Alternativ den Knoten auswählen und außerhalb von Eingabefeldern **F9**
@@ -102,3 +110,5 @@ Knotenansicht gesperrt. Zoom und Verschieben bleiben möglich. Änderungen an de
 Debugvariablen und Run-Patches stehen weiterhin im vollständigen Debugger zur
 Verfügung. Die Knotenansicht verändert weder Haltebedingungen noch die
 Auswertungs- und Abbruchregeln der Prüfengine.
+
+![Artikelgruppen nebeneinander und getrennte Überspringpfade](https://github.com/bugtesterdani/Testumgebung/raw/d7c6df3b1ca5621661b62bff849d2ae4f271c714/docs/handbuch/bilder/knoten-artikelvarianten.png)
