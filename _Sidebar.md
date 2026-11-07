@@ -34,6 +34,7 @@
 - [Eigene .NET-DLLs in Auftragsauswahl und Tests](https://github.com/bugtesterdani/Testumgebung/wiki/dotnet-dlls)
 - [Dynamische COM-Ports und Netzwerkverbindungen](https://github.com/bugtesterdani/Testumgebung/wiki/dynamische-verbindungen)
 - [Eigene Geräte im Projekt](https://github.com/bugtesterdani/Testumgebung/wiki/eigene-geraete)
+- [Lokaler Entra-Anmeldedienst](https://github.com/bugtesterdani/Testumgebung/wiki/entra-dienst)
 - [Entra-Registrierung und Zugang einrichten](https://github.com/bugtesterdani/Testumgebung/wiki/entra-registrierung)
 - [Externe Programme, Python-Skripte und DLL-Main aufrufen](https://github.com/bugtesterdani/Testumgebung/wiki/externe-prozesse)
 - [Reale Geräte einbinden (Etappe 10)](https://github.com/bugtesterdani/Testumgebung/wiki/geraete)
