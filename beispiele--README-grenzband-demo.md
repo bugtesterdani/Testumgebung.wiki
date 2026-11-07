@@ -1,6 +1,6 @@
 # Beispiel zu PR #76: Live-Messkurve mit Grenzband
 
-**Projektdatei:** [grenzband-demo.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/b2b6e076a575d91cf9278519d319827e18a2ed5d/docs/beispiele/grenzband-demo.tproj.json)
+**Projektdatei:** [grenzband-demo.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/9d7c69f7e66bc31b5ba60df6a9342daa7c64de96/docs/beispiele/grenzband-demo.tproj.json)
 
 Das Beispiel benötigt einen Build aus **PR #76** oder eine spätere Version mit den Messwertverlauf-Bausteinen. Alle Werte entstehen im Projekt; zusätzliche Geräte, Skripte und Bibliotheken werden nicht benötigt.
 
@@ -14,7 +14,7 @@ Das Beispiel benötigt einen Build aus **PR #76** oder eine spätere Version mit
 
 ## Fälle und erwartete Ergebnisse
 
-Das eingebettete Grenzband `demo-spannungsband@1` hat die Stützpunkte **0 s und 5 s**, jeweils Untergrenze **4 V** und Obergrenze **6 V**. Es deckt den gesamten Zeitraum ab. Die bereits eingebetteten Grenzen liegen zusätzlich als lesbare [CSV-Vorlage](https://github.com/bugtesterdani/Testumgebung/blob/b2b6e076a575d91cf9278519d319827e18a2ed5d/docs/beispiele/grenzband-demo-grenzen.csv) bei; ein erneuter Import ist für den Start nicht nötig. Zusatzabweichung ist **10 %**: vorzeitiges Aufnahmeende unter **3,6 V** beziehungsweise über **6,6 V**.
+Das eingebettete Grenzband `demo-spannungsband@1` hat die Stützpunkte **0 s und 5 s**, jeweils Untergrenze **4 V** und Obergrenze **6 V**. Es deckt den gesamten Zeitraum ab. Die bereits eingebetteten Grenzen liegen zusätzlich als lesbare [CSV-Vorlage](https://github.com/bugtesterdani/Testumgebung/blob/9d7c69f7e66bc31b5ba60df6a9342daa7c64de96/docs/beispiele/grenzband-demo-grenzen.csv) bei; ein erneuter Import ist für den Start nicht nötig. Zusatzabweichung ist **10 %**: vorzeitiges Aufnahmeende unter **3,6 V** beziehungsweise über **6,6 V**.
 
 | Auswahl | Daten | Aufnahme | Erwartung |
 | --- | --- | --- | --- |
@@ -41,4 +41,4 @@ Weitere Einzelheiten: [Messwertverläufe und Grenzbandprüfung](https://github.c
 
 ## Kondensatorladung mit simuliertem Netzteil und Spannungsmessgerät
 
-Ein weiteres [ausführbares Projekt](https://github.com/bugtesterdani/Testumgebung/blob/b2b6e076a575d91cf9278519d319827e18a2ed5d/docs/beispiele/kondensatorladung-demo.tproj.json) zeigt die Ladung eines 0,1-F-Kondensators bei 0,1 A bis 5 V. Die Spannung wird alle 200 ms über einen separaten simulierten DMM-Kanal gelesen und gegen eine zeitabhängige Sollkurve bewertet. [Anleitung und Modellgrenzen](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-kondensatorladung).
+Ein weiteres [ausführbares Projekt](https://github.com/bugtesterdani/Testumgebung/blob/9d7c69f7e66bc31b5ba60df6a9342daa7c64de96/docs/beispiele/kondensatorladung-demo.tproj.json) zeigt die Ladung eines 0,1-F-Kondensators bei 0,1 A bis 5 V. Die Spannung wird alle 200 ms über einen separaten simulierten DMM-Kanal gelesen und gegen eine zeitabhängige Sollkurve bewertet. [Anleitung und Modellgrenzen](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-kondensatorladung).
