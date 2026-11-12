@@ -21,7 +21,7 @@ Für Prozentsatz `p` liegen die zusätzlichen Abbruchgrenzen bei `Untergrenze �
 
 ## Grenzkurven und vollständiger Zeitraum
 
-Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/fe2fdb46411e6b6e2fe80cc6b821de6819beed5d/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
+Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/7f512341fa3339aa9ec0bc087be76462f4e06d66/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
 
 Jedes Grenzband muss den **gesamten eingestellten Zeitraum von 0 bis Messdauer** abdecken. Bei 10 s Messdauer muss die Grenzkurve bei 0 beginnen und mindestens bis 10 s reichen. Zwischen den Stützpunkten wird linear interpoliert; einzelne Punkte müssen nicht zu jedem Abfragetakt vorhanden sein. Ein zu spät beginnendes oder zu früh endendes Grenzband wird **vor der ersten Geräteabfrage** abgelehnt. Das gilt für jeden Kanal, auch wenn die Aufnahme wegen FAIL später früher endet. Es gibt keine stillschweigende Extrapolation.
 
@@ -53,6 +53,23 @@ Alle drei manuellen Bausteine in denselben Prüflingstest legen:
 
 Ohne festgelegtes Zeitfenster prüft **Mindestdauer** weiterhin die Zeit zwischen erstem und letztem Messpunkt; `0` bewertet nur den aufgezeichneten Abschnitt. Ein Punkt nach der eingestellten Dauer ist ungültig. Bei manuell vorgegebenen Zeiten für den Abschlusspunkt exakt die Dauer liefern; es wird kein fehlender Messwert extrapoliert.
 
+Im Baustein **Messpunkt ergänzen** kann optional **Vorzeitiges Ende → Boolvariable** gesetzt werden. Der Wert
+ist nur dann `true`, wenn dieser Messpunkt die Aufnahme aufgrund der Zusatzabweichung vorzeitig beendet.
+Damit können reguläre Folgeschritte über eine Gruppenbedingung übersprungen werden, während die
+Exit-Gruppe die Aufnahme abschließt. Ein gewöhnliches FAIL innerhalb der Zusatzgrenze setzt das Ziel auf
+`false`. Übersprungene Messpunkte ändern die Variable nicht.
+
+## Messzeit beim Umschalten pausieren
+
+Bei einer manuell gesteuerten Aufnahme vor dem Umschalten den Baustein **Messzeit pausieren / fortsetzen**
+mit **Pausieren** und der Aufnahmekennung ausführen. Danach denselben Baustein mit **Fortsetzen** ausführen.
+**Messpunkt ergänzen** verwendet bei leerem Feld **Zeit** die verstrichene Aufnahmezeit ohne Pausen.
+Explizit eingetragene Zeitwerte werden unverändert ausgewertet. Während einer Pause liest der Messpunktschritt
+keine Geräte und ergänzt keine Punkte. Der Verlauf und die bisherige Grenzbewertung bleiben erhalten.
+Die Pause gilt für manuell gesteuerte Aufnahmen zwischen einzelnen Messpunkten.
+
+Die [Demo mit simuliertem Spannungsmessgerät](https://github.com/bugtesterdani/Testumgebung/blob/7f512341fa3339aa9ec0bc087be76462f4e06d66/docs/beispiele/werkerkurve-messzeitpause.tproj.json) zeigt im Szenario **Kurve** eine dreisekündige Umschaltung.
+
 ## Bewertung, Abbruch und Grenzen
 
 Messkurve und Grenzlinien werden stückweise linear verbunden. Die normale Bewertung berücksichtigt alle Messzeiten und alle dazwischenliegenden Grenzstützpunkte. So werden Verletzungen zwischen Messpunkten erkannt. Die Zusatzabweichung berücksichtigt außerdem Nulldurchgänge der Grenzen. Eine Verletzung zwischen Messpunkten kann erst beim Empfang des nächsten Punkts erkannt werden.
@@ -72,4 +89,4 @@ Die vorhandenen Kurven-Speicheroptionen führen Messung und Grenzen zu Ergebnisd
 
 ## Direkt ladbares Beispiel
 
-[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/fe2fdb46411e6b6e2fe80cc6b821de6819beed5d/docs/beispiele/grenzband-demo.tproj.json).
+[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/7f512341fa3339aa9ec0bc087be76462f4e06d66/docs/beispiele/grenzband-demo.tproj.json).
