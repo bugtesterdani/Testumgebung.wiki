@@ -17,8 +17,8 @@ das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglic
 
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/c3294502b0ecdf89f8c4258aa819fc48859f86bf/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/c3294502b0ecdf89f8c4258aa819fc48859f86bf/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/a5d782e8fc90144d91fe8b45971dd41bdfe5f4db/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/a5d782e8fc90144d91fe8b45971dd41bdfe5f4db/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
@@ -370,7 +370,7 @@ Keine separaten visuellen Koordinaten oder Scratch-Dateien erzeugen. Eine
 Wenn/Dann/Sonst-Vorlage speichert eine lokale Entscheidung über einen
 `wert.setzen`-Schritt, dann zwei bedingte Gruppen. Änderungen am ursprünglichen
 Eingang im Dann-Zweig dürfen nicht den Sonst-Zweig nachträglich aktivieren.
-[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/c3294502b0ecdf89f8c4258aa819fc48859f86bf/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
+[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/a5d782e8fc90144d91fe8b45971dd41bdfe5f4db/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
 und [Bedienung](https://github.com/bugtesterdani/Testumgebung/wiki/visuelle-blockprogrammierung).
 
 Die [Knotenansicht](https://github.com/bugtesterdani/Testumgebung/wiki/knotenansicht) verwendet dieselben strukturierten Gruppen
@@ -379,4 +379,4 @@ Bildschirmpositionen und Zoom sind kein Bestandteil der Projektdatei.
 
 ## LabJack-/RedLab-Ressourcen
 
-Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/c3294502b0ecdf89f8c4258aa819fc48859f86bf/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.
+Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/a5d782e8fc90144d91fe8b45971dd41bdfe5f4db/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.
