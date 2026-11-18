@@ -25,7 +25,7 @@ Nach parallelen Zweigen zeigt ein gemeinsamer Knoten das Warten auf alle Zweige.
 Zusammenführungen liegen unter dem längsten Zweig. Das vereinfacht die Darstellung,
 ohne die Gruppen, Variablenbereiche oder Ausführungsregeln des Programms zu verändern.
 
-![Verbundene Blöcke auf der Arbeitsfläche](https://github.com/bugtesterdani/Testumgebung/raw/da5d8213f900cd6f095667326edf7d16c076ff33/docs/handbuch/bilder/18-knotenansicht.png)
+![Verbundene Blöcke auf der Arbeitsfläche](https://github.com/bugtesterdani/Testumgebung/raw/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/handbuch/bilder/18-knotenansicht.png)
 
 ## Normale Gruppen mit Bedingungen
 
@@ -83,7 +83,7 @@ Variablenbindungen und die Simulation prüfen.
 
 ## Im Graphen debuggen
 
-![Haltepunkt mit aktuellen Variablenwerten](https://github.com/bugtesterdani/Testumgebung/raw/da5d8213f900cd6f095667326edf7d16c076ff33/docs/handbuch/bilder/19-knoten-debugger.png)
+![Haltepunkt mit aktuellen Variablenwerten](https://github.com/bugtesterdani/Testumgebung/raw/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/handbuch/bilder/19-knoten-debugger.png)
 
 Haltepunkte über den **○ / ●**-Knopf am oberen Rand des gewünschten Knotens
 setzen. Alternativ den Knoten auswählen und außerhalb von Eingabefeldern **F9**
@@ -111,4 +111,4 @@ Debugvariablen und Run-Patches stehen weiterhin im vollständigen Debugger zur
 Verfügung. Die Knotenansicht verändert weder Haltebedingungen noch die
 Auswertungs- und Abbruchregeln der Prüfengine.
 
-![Artikelgruppen nebeneinander und getrennte Überspringpfade](https://github.com/bugtesterdani/Testumgebung/raw/da5d8213f900cd6f095667326edf7d16c076ff33/docs/handbuch/bilder/knoten-artikelvarianten.png)
+![Artikelgruppen nebeneinander und getrennte Überspringpfade](https://github.com/bugtesterdani/Testumgebung/raw/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/handbuch/bilder/knoten-artikelvarianten.png)
