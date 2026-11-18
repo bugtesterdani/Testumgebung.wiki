@@ -7,7 +7,7 @@ seitlichen Paletten oder Einstellungsfelder. Die klassische Darstellung bleibt
 
 ## In drei Schritten zum Ablauf
 
-![Direkte Eingaben in der Blockansicht](https://github.com/bugtesterdani/Testumgebung/raw/0b67ad759b5d3501ea0de7217948fd98089bf3be/docs/handbuch/bilder/16-blockansicht.png)
+![Direkte Eingaben in der Blockansicht](https://github.com/bugtesterdani/Testumgebung/raw/53219948e4b7417ceb1dbabaca655a52af3bbeda/docs/handbuch/bilder/16-blockansicht.png)
 
 1. Am gewünschten Abschnitt oder Block **+ Schritt** anklicken und einen Baustein
    aus der passenden Kategorie wählen.
@@ -59,7 +59,7 @@ Zielvariablen lassen sich aus einer Auswahlliste wählen. Bei Eingängen und
 Berechnungen stehen unter **◈ Wert aus Blöcken** sichtbare Variablen sowie
 Zahlen-, Text-, Ja/Nein-, Rechen-, Vergleichs- und Logikblöcke bereit.
 
-![Ausdruck direkt im Ablaufblock zusammensetzen](https://github.com/bugtesterdani/Testumgebung/raw/0b67ad759b5d3501ea0de7217948fd98089bf3be/docs/handbuch/bilder/17-ausdrucksbloecke.png)
+![Ausdruck direkt im Ablaufblock zusammensetzen](https://github.com/bugtesterdani/Testumgebung/raw/53219948e4b7417ceb1dbabaca655a52af3bbeda/docs/handbuch/bilder/17-ausdrucksbloecke.png)
 
 1. Einen Steckplatz oder bestehenden Ausdrucksblock anklicken.
 2. Einen passenden Werte- oder Operatorblock einsetzen. **↶** legt einen Operator
