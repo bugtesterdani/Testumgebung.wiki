@@ -4,15 +4,15 @@ Prüfstand: 2026-11-03. Binärstand: MSIX 1.2.1.0. Die Version einer NuGet-Kompo
 
 ## Dateien für die genaue Auswertung
 
-- [Alle eigenen Projekte](https://github.com/bugtesterdani/Testumgebung/blob/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/licensing/projects.csv)
-- [NuGet-Versionen, Lizenzen und Verwendungsorte](https://github.com/bugtesterdani/Testumgebung/blob/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/licensing/nuget.csv)
-- [Jede ausgelieferte Binär-/Bibliotheksdatei](https://github.com/bugtesterdani/Testumgebung/blob/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/licensing/binaries.csv)
-- [Prüfsummen aller Lizenz- und Hinweisdateien](https://github.com/bugtesterdani/Testumgebung/blob/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/licensing/license-files.csv)
-- [Aufgelöste NuGet-Abhängigkeitskanten je Projekt/Framework](https://github.com/bugtesterdani/Testumgebung/blob/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/licensing/dependency-edges.csv)
-- [Werkzeuge, Laufzeiten und native Bestandteile](https://github.com/bugtesterdani/Testumgebung/blob/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/licensing/tools.csv)
-- [In pip eingebettete Pakete](https://github.com/bugtesterdani/Testumgebung/blob/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/licensing/pip-vendors.csv)
-- [Externe Treiber und DLLs](https://github.com/bugtesterdani/Testumgebung/blob/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/licensing/external.csv)
-- [Vollständige Rohdaten und Release-Manifeste](https://github.com/bugtesterdani/Testumgebung/blob/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/docs/licensing/inventory.json)
+- [Alle eigenen Projekte](https://github.com/bugtesterdani/Testumgebung/blob/32673808f0066264ad43cf938e3013906d6d21ea/docs/licensing/projects.csv)
+- [NuGet-Versionen, Lizenzen und Verwendungsorte](https://github.com/bugtesterdani/Testumgebung/blob/32673808f0066264ad43cf938e3013906d6d21ea/docs/licensing/nuget.csv)
+- [Jede ausgelieferte Binär-/Bibliotheksdatei](https://github.com/bugtesterdani/Testumgebung/blob/32673808f0066264ad43cf938e3013906d6d21ea/docs/licensing/binaries.csv)
+- [Prüfsummen aller Lizenz- und Hinweisdateien](https://github.com/bugtesterdani/Testumgebung/blob/32673808f0066264ad43cf938e3013906d6d21ea/docs/licensing/license-files.csv)
+- [Aufgelöste NuGet-Abhängigkeitskanten je Projekt/Framework](https://github.com/bugtesterdani/Testumgebung/blob/32673808f0066264ad43cf938e3013906d6d21ea/docs/licensing/dependency-edges.csv)
+- [Werkzeuge, Laufzeiten und native Bestandteile](https://github.com/bugtesterdani/Testumgebung/blob/32673808f0066264ad43cf938e3013906d6d21ea/docs/licensing/tools.csv)
+- [In pip eingebettete Pakete](https://github.com/bugtesterdani/Testumgebung/blob/32673808f0066264ad43cf938e3013906d6d21ea/docs/licensing/pip-vendors.csv)
+- [Externe Treiber und DLLs](https://github.com/bugtesterdani/Testumgebung/blob/32673808f0066264ad43cf938e3013906d6d21ea/docs/licensing/external.csv)
+- [Vollständige Rohdaten und Release-Manifeste](https://github.com/bugtesterdani/Testumgebung/blob/32673808f0066264ad43cf938e3013906d6d21ea/docs/licensing/inventory.json)
 
 Die CSV-Dateien verwenden UTF-8 mit BOM und lassen sich in Excel importieren. `binaries.csv` enthält auch 945 statische `.a`-Bibliotheken; die 2687 Zeilen sind keine 2.104 unabhängigen Produkte. Mehrfach kopierte .NET-Worker-Dateien und Kit-Aliasprogramme sind absichtlich enthalten.
 
@@ -256,7 +256,7 @@ Historische lokale Bundles 1.0.0.0 bis 1.0.12.0 wurden hinsichtlich ihrer vorhan
 
 ## SVN-Integrationstestclient 1.15.0
 
-Der Qualitätslauf verwendet einen per SHA-256 gepinnten Windows-Testclient. Er wird nicht mit dem MSIX oder als Werkzeug-Download weitergegeben. Die Originalhinweise für Subversion und sämtliche enthaltenen Bibliotheken stehen unter [Herkunft und Lizenzen](https://github.com/bugtesterdani/Testumgebung/blob/9e9f7a7a686ec7510cdafb49065c1ae09e24cbe0/licenses/third-party/svn-tests/1.15.0/NOTICE.md).
+Der Qualitätslauf verwendet einen per SHA-256 gepinnten Windows-Testclient. Er wird nicht mit dem MSIX oder als Werkzeug-Download weitergegeben. Die Originalhinweise für Subversion und sämtliche enthaltenen Bibliotheken stehen unter [Herkunft und Lizenzen](https://github.com/bugtesterdani/Testumgebung/blob/32673808f0066264ad43cf938e3013906d6d21ea/licenses/third-party/svn-tests/1.15.0/NOTICE.md).
 
 ## Ergänzung Geräteintegration, 06.11.2026
 
