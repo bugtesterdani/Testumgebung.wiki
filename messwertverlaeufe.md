@@ -66,7 +66,7 @@ Grenzband geprüft. Beispiel: Normale Untergrenze 0 V, Abbruch-Untergrenze −0,
 
 ## Grenzkurven und vollständiger Zeitraum
 
-Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/7a0e970f54cc16e7b508f52f764fbfcd38d41559/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
+Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/f2b493050242114dc3a2657905d2ab9d333f196e/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
 
 Jedes Grenzband muss den **gesamten eingestellten Zeitraum von 0 bis Messdauer** abdecken. Bei 10 s Messdauer muss die Grenzkurve bei 0 beginnen und mindestens bis 10 s reichen. Zwischen den Stützpunkten wird linear interpoliert; einzelne Punkte müssen nicht zu jedem Abfragetakt vorhanden sein. Ein zu spät beginnendes oder zu früh endendes Grenzband wird **vor der ersten Geräteabfrage** abgelehnt. Das gilt für jeden Kanal, auch wenn die Aufnahme wegen FAIL später früher endet. Es gibt keine stillschweigende Extrapolation.
 
@@ -113,7 +113,7 @@ Explizit eingetragene Zeitwerte werden unverändert ausgewertet. Während einer 
 keine Geräte und ergänzt keine Punkte. Der Verlauf und die bisherige Grenzbewertung bleiben erhalten.
 Die Pause gilt für manuell gesteuerte Aufnahmen zwischen einzelnen Messpunkten.
 
-Die [Demo mit simuliertem Spannungsmessgerät](https://github.com/bugtesterdani/Testumgebung/blob/7a0e970f54cc16e7b508f52f764fbfcd38d41559/docs/beispiele/werkerkurve-messzeitpause.tproj.json) zeigt im Szenario **Kurve** eine dreisekündige Umschaltung.
+Die [Demo mit simuliertem Spannungsmessgerät](https://github.com/bugtesterdani/Testumgebung/blob/f2b493050242114dc3a2657905d2ab9d333f196e/docs/beispiele/werkerkurve-messzeitpause.tproj.json) zeigt im Szenario **Kurve** eine dreisekündige Umschaltung.
 
 ## Bei vorzeitigem Messende direkt zum Exit
 
@@ -135,6 +135,8 @@ Aufnahmen sind je Prüfling und Lauf getrennt. Maximal acht Kanäle pro Aufnahme
 
 ## Live-Diagramm und gespeicherte Daten
 
+Auch bei Steigungsauswertung werden Rohmesswerte unabhängig vom Steigungsfenster aktualisiert. Die Steigungsreihe enthält nur abgeschlossene Fenster (beim regulären Ende zusätzlich das verkürzte getrennte Restfenster). Bei 50-Punkte-Fenstern und 10-ms-Raster erscheinen Rohmesswerte damit schon vor dem ersten Fenster und anschließend spätestens nach jeweils 250 ms; die Drosselung bleibt auch bei großen Aufnahmen erhalten.
+
 Der erste Wert erscheint sofort als farbiger Punkt. Weitere tatsächlich gelieferte Messwerte stehen an ihren Zeitpositionen und werden durch Linien verbunden. Beide ersten Punkte, die erste Grenzverletzung und das Aufnahmeende werden sofort gemeldet; sonst wird die Darstellung bei schnellen Aufnahmen auf etwa vier Aktualisierungen pro Sekunde begrenzt. Die Kurve ist in der Einzelansicht und getrennt je Seite in der Doppelplatzansicht sichtbar. Auf kleinen Bildschirmen bleibt der Bereich scrollbar.
 
 Die Anzeige nennt bereits während der Aufnahme **FAIL festgestellt**, sobald eine normale Grenzverletzung bekannt ist. Dies beendet die Aufnahme ohne zusätzliche Abweichung noch nicht. Messung, Unter-/Obergrenze und rote Verletzungsmarkierungen bleiben sichtbar. Bis zu 1.000 sichtbare Originalpunkte je Kanal werden als Punkte dargestellt, bei größeren Mengen einschließlich erstem und neuestem Punkt reduziert. Zusätzlich interpolierte Stützpunkte erhalten keine Punktmarkierung. Die Bewertung verwendet weiterhin sämtliche Daten.
@@ -144,7 +146,7 @@ Die vorhandenen Kurven-Speicheroptionen führen Messung und Grenzen zu Ergebnisd
 
 ## Direkt ladbares Beispiel
 
-[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/7a0e970f54cc16e7b508f52f764fbfcd38d41559/docs/beispiele/grenzband-demo.tproj.json).
+[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/f2b493050242114dc3a2657905d2ab9d333f196e/docs/beispiele/grenzband-demo.tproj.json).
 
 ## Rohdatenformat und Anzeige (Ergebnisformat 2)
 
