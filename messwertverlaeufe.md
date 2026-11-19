@@ -21,6 +21,8 @@ In **Messwertverlauf beginnen** oder **Messwertverlauf aufnehmen** die **Grenzau
 | Steigung in getrennten Fenstern | bei 5 Punkten: 1–5, 6–10, 11–15, … |
 | Steigung im gleitenden Fenster | bei 5 Punkten: 1–5, 2–6, 3–7, … |
 
+Bei getrennten Fenstern wird am regulären Ende, beim erreichten Zielband und beim manuellen Bewerten auch das angebrochene Restfenster genau einmal geprüft. Ein einzelner Restpunkt verwendet den letzten Punkt des vorherigen Fensters. Sicherheits- und bereits ausgelöste Abbruchgrenzen verhindern diese Zusatzprüfung. Dieselben Grenzen, Sammelschwellen und Anlaufausnahmen gelten; `PartialWindowTimes` kennzeichnet die Endzeit in den Metadaten. Die Kurvenansicht nennt das verkürzte Restfenster im Hinweistext. Alte gespeicherte Bewertungen bleiben maßgeblich; zusätzliche Restfenster ohne neue Grenzverletzung erzeugen keinen pauschalen Abweichungshinweis.
+
 Für jedes vollständige Fenster wird die Differenz zwischen End- und Startwert durch die verstrichene Messzeit in Sekunden geteilt. Eine Änderung von 2 V auf 5 V in 2 s ergibt +1,5 V/s. Das Diagramm zeigt diese Steigung am letzten Zeitpunkt des Fensters und die eingestellten Min-/Max-Grenzen. Die Grenzen gelten für jeden Kanal in seiner jeweiligen Einheit pro Sekunde.
 
 Unvollständige Fenster am Ende bleiben unbewertet. Ohne vollständiges Fenster ergibt die Aufnahme ERROR. Der optionale Sofortabbruch verwendet die Steigungsgrenzen. Separate Abbruchgrenzkurven stehen für das Wert-Grenzband zur Verfügung.
@@ -64,7 +66,7 @@ Grenzband geprüft. Beispiel: Normale Untergrenze 0 V, Abbruch-Untergrenze −0,
 
 ## Grenzkurven und vollständiger Zeitraum
 
-Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/fa07a4bebad0ee2dcf2e30c80311bf97312f3086/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
+Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/7a0e970f54cc16e7b508f52f764fbfcd38d41559/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
 
 Jedes Grenzband muss den **gesamten eingestellten Zeitraum von 0 bis Messdauer** abdecken. Bei 10 s Messdauer muss die Grenzkurve bei 0 beginnen und mindestens bis 10 s reichen. Zwischen den Stützpunkten wird linear interpoliert; einzelne Punkte müssen nicht zu jedem Abfragetakt vorhanden sein. Ein zu spät beginnendes oder zu früh endendes Grenzband wird **vor der ersten Geräteabfrage** abgelehnt. Das gilt für jeden Kanal, auch wenn die Aufnahme wegen FAIL später früher endet. Es gibt keine stillschweigende Extrapolation.
 
@@ -111,7 +113,7 @@ Explizit eingetragene Zeitwerte werden unverändert ausgewertet. Während einer 
 keine Geräte und ergänzt keine Punkte. Der Verlauf und die bisherige Grenzbewertung bleiben erhalten.
 Die Pause gilt für manuell gesteuerte Aufnahmen zwischen einzelnen Messpunkten.
 
-Die [Demo mit simuliertem Spannungsmessgerät](https://github.com/bugtesterdani/Testumgebung/blob/fa07a4bebad0ee2dcf2e30c80311bf97312f3086/docs/beispiele/werkerkurve-messzeitpause.tproj.json) zeigt im Szenario **Kurve** eine dreisekündige Umschaltung.
+Die [Demo mit simuliertem Spannungsmessgerät](https://github.com/bugtesterdani/Testumgebung/blob/7a0e970f54cc16e7b508f52f764fbfcd38d41559/docs/beispiele/werkerkurve-messzeitpause.tproj.json) zeigt im Szenario **Kurve** eine dreisekündige Umschaltung.
 
 ## Bei vorzeitigem Messende direkt zum Exit
 
@@ -142,7 +144,7 @@ Die vorhandenen Kurven-Speicheroptionen führen Messung und Grenzen zu Ergebnisd
 
 ## Direkt ladbares Beispiel
 
-[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/fa07a4bebad0ee2dcf2e30c80311bf97312f3086/docs/beispiele/grenzband-demo.tproj.json).
+[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/7a0e970f54cc16e7b508f52f764fbfcd38d41559/docs/beispiele/grenzband-demo.tproj.json).
 
 ## Rohdatenformat und Anzeige (Ergebnisformat 2)
 
