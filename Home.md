@@ -29,6 +29,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Beispiel zu PR #76: Live-Messkurve mit Grenzband](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo)
 - [Kondensatorladung mit Simulationsgeräten](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-kondensatorladung)
 - [Betriebsmodus, Diagnose und externe Laufzeitdateien](https://github.com/bugtesterdani/Testumgebung/wiki/betriebsmodus-und-laufzeit)
+- [Verlustfreies cab-JScript-Dokument – AP 1](https://github.com/bugtesterdani/Testumgebung/wiki/cab--parser)
 - [cab-JScript-Katalog – Prüfstand AP 0](https://github.com/bugtesterdani/Testumgebung/wiki/cab--README)
 - [Chroma 61602 und ET Instrumente EAQ-1000](https://github.com/bugtesterdani/Testumgebung/wiki/chroma-und-eaq)
 - [Code-Dokumentation und Doxygen](https://github.com/bugtesterdani/Testumgebung/wiki/code-dokumentation)
