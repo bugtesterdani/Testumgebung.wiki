@@ -74,6 +74,12 @@ Befehle oder Werte und Positionen außerhalb der Etikettenmaße erscheinen als
 Warnungen. Die Prüfung sendet keine Befehle an einen Drucker.
 [Definitionen und Validierung](https://github.com/bugtesterdani/Testumgebung/wiki/cab--validierung)
 
+**Inhaltsfeld-Vorschau …** zeigt die 107 Inhaltsfelder mit hervorgehobener Quelle,
+Offlinewert und Handbuchhinweisen. Beispielzeit und regionale Regeln werden im
+Projekt gespeichert. Druckerabhängige Werte bleiben gekennzeichnete Platzhalter.
+Bei widersprüchlichen Handbuchangaben nennt die Vorschau ihre Annahme.
+[Inhaltsfelder und Vorschau](https://github.com/bugtesterdani/Testumgebung/wiki/cab--inhaltsfelder)
+
 Der strukturierte [JScript-Katalog](https://github.com/bugtesterdani/Testumgebung/wiki/cab--README) enthält 237 anhand der
 Handbuchausgabe 07/2026 geprüfte Einträge, einschließlich dokumentierter
 Widersprüche und unklarer Angaben. Schema- und Konsistenztests sichern die
