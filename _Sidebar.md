@@ -30,6 +30,7 @@
 - [Betriebsmodus, Diagnose und externe Laufzeitdateien](https://github.com/bugtesterdani/Testumgebung/wiki/betriebsmodus-und-laufzeit)
 - [Verlustfreies cab-JScript-Dokument – AP 1](https://github.com/bugtesterdani/Testumgebung/wiki/cab--parser)
 - [cab-JScript-Katalog – Prüfstand AP 0](https://github.com/bugtesterdani/Testumgebung/wiki/cab--README)
+- [Definitionen und Validierung – AP 2](https://github.com/bugtesterdani/Testumgebung/wiki/cab--validierung)
 - [Chroma 61602 und ET Instrumente EAQ-1000](https://github.com/bugtesterdani/Testumgebung/wiki/chroma-und-eaq)
 - [Code-Dokumentation und Doxygen](https://github.com/bugtesterdani/Testumgebung/wiki/code-dokumentation)
 - [Datenverarbeitung in Testumgebung](https://github.com/bugtesterdani/Testumgebung/wiki/datenschutz)
