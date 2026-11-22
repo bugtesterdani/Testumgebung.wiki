@@ -1,6 +1,6 @@
 # DAQ-Demo: Analog, Digital und Messverlauf ohne Hardware
 
-[Projektdatei öffnen](https://github.com/bugtesterdani/Testumgebung/blob/181d91950bfcaeda776d7a482203bb9dfe235b44/docs/beispiele/daq-demo.tproj.json). Das Beispiel verwendet die vorhandenen Ablaufpunkte und prüft eine Rückkopplung von DAC0 auf AIN0 sowie den Zustand von DIO4. Es zeichnet eine Sekunde lang die Spannung auf und bewertet das Band 2,4–2,6 V.
+[Projektdatei öffnen](https://github.com/bugtesterdani/Testumgebung/blob/479d43c263ab92e958d4a4c02c63cbc421325a52/docs/beispiele/daq-demo.tproj.json). Das Beispiel verwendet die vorhandenen Ablaufpunkte und prüft eine Rückkopplung von DAC0 auf AIN0 sowie den Zustand von DIO4. Es zeichnet eine Sekunde lang die Spannung auf und bewertet das Band 2,4–2,6 V.
 
 ## Prüfplatz einrichten
 

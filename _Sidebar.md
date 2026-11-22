@@ -32,6 +32,7 @@
 - [Abdeckungsnachweis und Testkorpus – AP 8](https://github.com/bugtesterdani/Testumgebung/wiki/cab--abdeckungsnachweis)
 - [Inhaltsfelder und Offline-Vorschau – AP 3](https://github.com/bugtesterdani/Testumgebung/wiki/cab--inhaltsfelder)
 - [Verlustfreies cab-JScript-Dokument – AP 1](https://github.com/bugtesterdani/Testumgebung/wiki/cab--parser)
+- [Quelltextansicht – AP 4](https://github.com/bugtesterdani/Testumgebung/wiki/cab--quelltexteditor)
 - [cab-JScript-Katalog – Prüfstand AP 0](https://github.com/bugtesterdani/Testumgebung/wiki/cab--README)
 - [Definitionen und Validierung – AP 2](https://github.com/bugtesterdani/Testumgebung/wiki/cab--validierung)
 - [Chroma 61602 und ET Instrumente EAQ-1000](https://github.com/bugtesterdani/Testumgebung/wiki/chroma-und-eaq)
