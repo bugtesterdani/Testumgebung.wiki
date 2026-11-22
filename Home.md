@@ -31,6 +31,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Betriebsmodus, Diagnose und externe Laufzeitdateien](https://github.com/bugtesterdani/Testumgebung/wiki/betriebsmodus-und-laufzeit)
 - [cab-JScript-Abdeckung](https://github.com/bugtesterdani/Testumgebung/wiki/cab--abdeckung)
 - [Abdeckungsnachweis und Testkorpus – AP 8](https://github.com/bugtesterdani/Testumgebung/wiki/cab--abdeckungsnachweis)
+- [Eigenschaften und Aufträge – AP 5](https://github.com/bugtesterdani/Testumgebung/wiki/cab--eigenschaften)
 - [Inhaltsfelder und Offline-Vorschau – AP 3](https://github.com/bugtesterdani/Testumgebung/wiki/cab--inhaltsfelder)
 - [Verlustfreies cab-JScript-Dokument – AP 1](https://github.com/bugtesterdani/Testumgebung/wiki/cab--parser)
 - [Quelltextansicht – AP 4](https://github.com/bugtesterdani/Testumgebung/wiki/cab--quelltexteditor)
