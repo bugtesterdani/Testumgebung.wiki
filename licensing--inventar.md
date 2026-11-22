@@ -4,15 +4,15 @@ Prüfstand: 2026-11-03. Binärstand: MSIX 1.2.1.0. Die Version einer NuGet-Kompo
 
 ## Dateien für die genaue Auswertung
 
-- [Alle eigenen Projekte](https://github.com/bugtesterdani/Testumgebung/blob/03861f92b57788154a54e583c35a2162b3401608/docs/licensing/projects.csv)
-- [NuGet-Versionen, Lizenzen und Verwendungsorte](https://github.com/bugtesterdani/Testumgebung/blob/03861f92b57788154a54e583c35a2162b3401608/docs/licensing/nuget.csv)
-- [Jede ausgelieferte Binär-/Bibliotheksdatei](https://github.com/bugtesterdani/Testumgebung/blob/03861f92b57788154a54e583c35a2162b3401608/docs/licensing/binaries.csv)
-- [Prüfsummen aller Lizenz- und Hinweisdateien](https://github.com/bugtesterdani/Testumgebung/blob/03861f92b57788154a54e583c35a2162b3401608/docs/licensing/license-files.csv)
-- [Aufgelöste NuGet-Abhängigkeitskanten je Projekt/Framework](https://github.com/bugtesterdani/Testumgebung/blob/03861f92b57788154a54e583c35a2162b3401608/docs/licensing/dependency-edges.csv)
-- [Werkzeuge, Laufzeiten und native Bestandteile](https://github.com/bugtesterdani/Testumgebung/blob/03861f92b57788154a54e583c35a2162b3401608/docs/licensing/tools.csv)
-- [In pip eingebettete Pakete](https://github.com/bugtesterdani/Testumgebung/blob/03861f92b57788154a54e583c35a2162b3401608/docs/licensing/pip-vendors.csv)
-- [Externe Treiber und DLLs](https://github.com/bugtesterdani/Testumgebung/blob/03861f92b57788154a54e583c35a2162b3401608/docs/licensing/external.csv)
-- [Vollständige Rohdaten und Release-Manifeste](https://github.com/bugtesterdani/Testumgebung/blob/03861f92b57788154a54e583c35a2162b3401608/docs/licensing/inventory.json)
+- [Alle eigenen Projekte](https://github.com/bugtesterdani/Testumgebung/blob/d3b67a8f0c36f624bcd9ee55fe84a7e1615ffaa1/docs/licensing/projects.csv)
+- [NuGet-Versionen, Lizenzen und Verwendungsorte](https://github.com/bugtesterdani/Testumgebung/blob/d3b67a8f0c36f624bcd9ee55fe84a7e1615ffaa1/docs/licensing/nuget.csv)
+- [Jede ausgelieferte Binär-/Bibliotheksdatei](https://github.com/bugtesterdani/Testumgebung/blob/d3b67a8f0c36f624bcd9ee55fe84a7e1615ffaa1/docs/licensing/binaries.csv)
+- [Prüfsummen aller Lizenz- und Hinweisdateien](https://github.com/bugtesterdani/Testumgebung/blob/d3b67a8f0c36f624bcd9ee55fe84a7e1615ffaa1/docs/licensing/license-files.csv)
+- [Aufgelöste NuGet-Abhängigkeitskanten je Projekt/Framework](https://github.com/bugtesterdani/Testumgebung/blob/d3b67a8f0c36f624bcd9ee55fe84a7e1615ffaa1/docs/licensing/dependency-edges.csv)
+- [Werkzeuge, Laufzeiten und native Bestandteile](https://github.com/bugtesterdani/Testumgebung/blob/d3b67a8f0c36f624bcd9ee55fe84a7e1615ffaa1/docs/licensing/tools.csv)
+- [In pip eingebettete Pakete](https://github.com/bugtesterdani/Testumgebung/blob/d3b67a8f0c36f624bcd9ee55fe84a7e1615ffaa1/docs/licensing/pip-vendors.csv)
+- [Externe Treiber und DLLs](https://github.com/bugtesterdani/Testumgebung/blob/d3b67a8f0c36f624bcd9ee55fe84a7e1615ffaa1/docs/licensing/external.csv)
+- [Vollständige Rohdaten und Release-Manifeste](https://github.com/bugtesterdani/Testumgebung/blob/d3b67a8f0c36f624bcd9ee55fe84a7e1615ffaa1/docs/licensing/inventory.json)
 
 Die CSV-Dateien verwenden UTF-8 mit BOM und lassen sich in Excel importieren. `binaries.csv` enthält auch 945 statische `.a`-Bibliotheken; die 2687 Zeilen sind keine 2.104 unabhängigen Produkte. Mehrfach kopierte .NET-Worker-Dateien und Kit-Aliasprogramme sind absichtlich enthalten.
 
@@ -254,9 +254,15 @@ Manche EXEs sind Alias-Launcher ohne eigene Versionsressource. Bei GNU-Utilities
 Historische lokale Bundles 1.0.0.0 bis 1.0.12.0 wurden hinsichtlich ihrer vorhandenen Versionen erfasst, aber nicht alle erneut bis zur letzten Datei inventarisiert. Die genaue Dateiliste gilt für den oben genannten inventarisierten MSIX-Stand. Frühere Veröffentlichungen erhalten fehlende Lizenztexte nicht rückwirkend.
 
 
+## Ergänzung cab-Barcodevorschau, 22.11.2026
+
+ZXing.Net 0.16.11 ist als unveränderte NuGet-Laufzeitabhängigkeit ergänzt,
+exakt gebunden und unter Apache-2.0 mit Originallizenz inventarisiert.
+Details und Abgrenzung zum historischen MSIX: [Barcode-Lizenzbericht](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--cab-barcodes).
+
 ## SVN-Integrationstestclient 1.15.0
 
-Der Qualitätslauf verwendet einen per SHA-256 gepinnten Windows-Testclient. Er wird nicht mit dem MSIX oder als Werkzeug-Download weitergegeben. Die Originalhinweise für Subversion und sämtliche enthaltenen Bibliotheken stehen unter [Herkunft und Lizenzen](https://github.com/bugtesterdani/Testumgebung/blob/03861f92b57788154a54e583c35a2162b3401608/licenses/third-party/svn-tests/1.15.0/NOTICE.md).
+Der Qualitätslauf verwendet einen per SHA-256 gepinnten Windows-Testclient. Er wird nicht mit dem MSIX oder als Werkzeug-Download weitergegeben. Die Originalhinweise für Subversion und sämtliche enthaltenen Bibliotheken stehen unter [Herkunft und Lizenzen](https://github.com/bugtesterdani/Testumgebung/blob/d3b67a8f0c36f624bcd9ee55fe84a7e1615ffaa1/licenses/third-party/svn-tests/1.15.0/NOTICE.md).
 
 ## Ergänzung Geräteintegration, 06.11.2026
 
