@@ -43,7 +43,7 @@ Die Managed-SNI-Auswahl ist [von Microsoft dokumentiert](https://learn.microsoft
 Die ursprüngliche Abstractions-Lizenzlücke wird nicht mit irgendeiner aktuellen
 xUnit-Lizenz überdeckt: Das Repository `xunit/abstractions.xunit` bezeichnet genau
 seinen Bestand als eingefrorene xUnit-2.0-Abstractions und nennt Apache 2.
-Der gesicherte [README-Beleg](https://github.com/bugtesterdani/Testumgebung/blob/48a7f71d3f8839c6f982011df8d3e6af67666083/licenses/third-party/nuget/xunit.abstractions/2.0.3/UPSTREAM-LICENSE-DECLARATION.md)
+Der gesicherte [README-Beleg](https://github.com/bugtesterdani/Testumgebung/blob/4f574143b148717da5eb0a1946810037463f38b6/licenses/third-party/nuget/xunit.abstractions/2.0.3/UPSTREAM-LICENSE-DECLARATION.md)
 ist auf Commit `f2543476df0d5d30a23f65528b87871fed8edc4c` festgelegt.
 Der Original-Lizenztext stammt aus demselben Abstractions-Commit. Der Vergleich
 mit Tag `2.0.3` enthält ausschließlich README, Lizenz- und Build-/Projektdateien,
@@ -70,7 +70,7 @@ dass das alte NuGet rückwirkend eine eingebettete Lizenzdatei enthielte.
 ## Release-Nachprüfung
 
 Der neue Bundle-Stand und seine vollständigen Versions-/Dateilisten werden nach
-Fertigstellung in [Inventar](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--inventar) und [Rohdaten](https://github.com/bugtesterdani/Testumgebung/blob/48a7f71d3f8839c6f982011df8d3e6af67666083/docs/licensing/inventory.json) ausgewiesen.
+Fertigstellung in [Inventar](https://github.com/bugtesterdani/Testumgebung/wiki/licensing--inventar) und [Rohdaten](https://github.com/bugtesterdani/Testumgebung/blob/4f574143b148717da5eb0a1946810037463f38b6/docs/licensing/inventory.json) ausgewiesen.
 Der Build blockiert native SNI-Dateien, libtommath.dll, ungeprüfte OPC-Versionen,
 bekannt beanstandete SQLite-Versionen, fehlende Root-Texte und abweichende Kit-Quellen.
 
