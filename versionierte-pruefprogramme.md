@@ -15,11 +15,11 @@ Die Migration ergänzt ausschließlich den Katalog. Sie verändert keine Prüfer
 
 Nach Aktivierung des Katalogs benötigt jede neue endgültige Freigabe einen Remote-Quellnachweis. Vorhandene Freigaben bleiben auswählbar. Neue Quellpakete benötigen die neue Software auch an den Produktivplätzen; ältere Paketleser können den zusätzlichen Nachweis nicht prüfen.
 
-![Programmquellen und Remote-Entwurf](https://github.com/bugtesterdani/Testumgebung/raw/1453bb9118dd8ac393c6fb0b7d4c03cc7630712b/docs/handbuch/bilder/20-programmquellen.png)
+![Programmquellen und Remote-Entwurf](https://github.com/bugtesterdani/Testumgebung/raw/d42aee8f1a2786fa2eeaf5ea5ea92f62b2a4b076/docs/handbuch/bilder/20-programmquellen.png)
 
 ## Git-/SVN-Client und Anmeldung
 
-Nur Entwicklungs- und Freigaberechner benötigen `git.exe` bzw. `svn.exe`. Die Software ruft diese Werkzeuge direkt mit getrennten Argumenten auf. Sie werden nicht mit dem MSIX ausgeliefert. Unter **Lokale Git-/SVN-Clients** können vorhandene ausführbare Dateien ausgewählt werden, indem ihr vollständiger Pfad eingegeben wird. Diese Einstellung bleibt im lokalen Windows-Benutzerprofil (`versionsverwaltungsclients.json`).
+Für neue versionierte SQL-Releases benötigen auch Produktivplätze beim ersten Laden `git.exe` bzw. `svn.exe` und Lesezugriff auf das Repository, sofern noch kein gültiger lokaler Cache vorhanden ist. Die Software ruft diese Werkzeuge direkt mit getrennten Argumenten auf. Sie werden nicht mit dem MSIX ausgeliefert. Unter **Lokale Git-/SVN-Clients** können vorhandene ausführbare Dateien ausgewählt werden, indem ihr vollständiger Pfad eingegeben wird. Diese Einstellung bleibt im lokalen Windows-Benutzerprofil (`versionsverwaltungsclients.json`).
 
 Bei **Vorhandene Client-Anmeldung / SSH** muss der Zugriff zuvor mit dem jeweiligen Client eingerichtet sein. Verwendet dessen Credential Helper, Windows-Anmeldespeicher beziehungsweise SSH-Konfiguration. Zugangsdaten gehören weder in die Repository-URL noch in das Projekt oder den zentralen Katalog. Alternative Zugangsdaten werden ausschließlich im Bereich **Lokale Repository-Anmeldung** eingegeben. Die Clientprozesse laufen nicht interaktiv, brechen nach einem Zeitlimit ab und umgehen keine TLS-/SSH-Hostprüfung.
 
@@ -47,7 +47,7 @@ Ein leeres Geheimnisfeld übernimmt beim Speichern das vorhandene Geheimnis nur 
 
 Die ausdrücklich gewählten SVN-Modi verwenden eine temporäre, isolierte Clientkonfiguration. Dadurch können vorhandene serverbezogene Anmelderegeln oder gespeicherte Konten die gewählte Methode nicht überschreiben. Individuelle SVN-Proxy- oder Zertifikatskonfigurationen werden in diesen Modi nicht aus dem bisherigen Clientprofil übernommen; falls diese erforderlich sind, die vorhandene Client-Anmeldung verwenden. Es werden keine Zertifikatsfehler übergangen.
 
-Die Windows-Anmeldung ist kein automatischer Wechsel zu einem anderen SVN-Benutzerkonto. Falls der Server keine integrierte Anmeldung akzeptiert, muss **SVN-Benutzername und Passwort** ausdrücklich ausgewählt werden. TLS- und SSH-Hostprüfungen bleiben aktiv. Produktivplätze benötigen weiterhin weder Repository-Clients noch diese Zugangsdaten, um bereits freigegebene Pakete aus der Ablage zu laden.
+Die Windows-Anmeldung ist kein automatischer Wechsel zu einem anderen SVN-Benutzerkonto. Falls der Server keine integrierte Anmeldung akzeptiert, muss **SVN-Benutzername und Passwort** ausdrücklich ausgewählt werden. TLS- und SSH-Hostprüfungen bleiben aktiv. Vorhandene eingebettete Pakete sind weiterhin ohne Repository-Zugriff lesbar. Für neue SQL-Quellreferenzen muss der Repository-Zugriff im Windows-Konto des Produktivplatzes eingerichtet sein; ein bereits geprüfter lokaler Cache erlaubt das Laden ohne erneuten Repository-Abruf.
 
 Technische Referenzen: [Git: Laufzeitkonfiguration und HTTP-Header](https://git-scm.com/docs/git-config), [Subversion: Runtime-Konfiguration und Authentifizierung](https://subversion.apache.org/docs/api/latest/svn__config_8h.html).
 
@@ -83,7 +83,13 @@ Commit und Push erfolgen mit dem eigenen Client. Die Testumgebung führt keinen 
 
 Git verwendet einen frischen Bare-Clone des konfigurierten Remote-Branches. Ein ausdrücklich angegebener Commit muss von dessen Spitze aus erreichbar sein. Der Export kommt ausschließlich aus diesem Commit, nicht aus der geöffneten Arbeitskopie. SVN fragt den Server ab und verwendet feste operative und Peg-Revision sowie Repository-UUID und Pfad. `svn:externals` werden nicht nachgeladen; Git-Submodule/LFS-Inhalte werden nicht automatisch aufgelöst. Benötigte Dateien müssen vollständig im exportierten Quellbaum vorhanden sein.
 
-Das unveränderliche Paket enthält das serialisierte Prüfprogramm, die bisherigen eingebetteten Bausteine/DLLs und ein vollständiges `source.zip` des exportierten Dateibaums. Commit/Revision, Repository-Identität, Quellkonfiguration und Prüfsummen gehören zum Paket in der Datenbank. Unmittelbar vor der endgültigen Freigabe wird dieselbe Remote-Version erneut exportiert und mit dem geprüften Quellarchiv verglichen. Fehlende Remote-Erreichbarkeit, geänderte Repository-Identität oder abweichende Dateien verhindern die Freigabe.
+Neue versionierte SQL-Releases verwenden ab R10 das Paketformat `testumgebung.source-reference/1`. In SQL stehen nur das Manifest mit Repository, Projektpfad, vollständigem Commit/Revision, Repository-Identität und Inhaltsprüfsummen sowie gegebenenfalls der Laufzeitnachweis. Projekt-JSON, eingebetteter Quellcode, DLL-Inhalte und `source.zip` werden dabei nicht in SQL gespeichert. Ein Branchname oder Hash allein genügt nicht zur Wiederherstellung. Der Paket-Hash im Ergebnisnachweis bezeichnet das unveränderliche Referenzpaket.
+
+Beim Laden wird exakt die gespeicherte Revision exportiert. Projekt-Hash, Repository-Identität und alle Manifest-Prüfsummen einschließlich des gesamten Quellarchivs müssen übereinstimmen. Es gibt keinen Rückfall auf den aktuellen Branchstand. Git-Commits müssen im konfigurierten Branch erreichbar bleiben; freigegebene Historie daher nicht durch Force-Push entfernen. SVN-Revisionen und Repository-Identität müssen erhalten bleiben.
+
+Geprüfte Inhalte werden lokal unter `%LOCALAPPDATA%/Testumgebung/SourceReleaseCache` gespeichert. Der Cache enthält das vollständige Material zur Wiederherstellung und wird bei jeder Nutzung erneut gegen das SQL-Manifest geprüft, auch nach einem Anwendungsneustart. Fehlt ein gültiger Cache, muss das Repository erreichbar sein. Beschädigte Cache-Dateien werden nicht verwendet; ein erfolgreicher Remote-Abruf ersetzt sie. Ist der Cache nicht beschreibbar, bleibt das online geprüfte Paket nutzbar, benötigt beim nächsten Laden aber wieder Repository-Zugriff. Der Cache ist keine zentrale Sicherung des Repositorys.
+
+Unmittelbar vor der endgültigen Freigabe wird dieselbe Remote-Version unabhängig vom Cache erneut exportiert und mit den geprüften Quellarchiv-Hashes verglichen. Fehlende Remote-Erreichbarkeit, geänderte Repository-Identität oder abweichende Dateien verhindern die Freigabe. Vorhandene eingebettete SQL-Releases werden nicht verändert und bleiben lesbar. Nicht versionierte Releases sowie neue Pakete in der Ordnerablage bleiben vollständig eingebettet. Ältere Software kann das neue Referenzformat nicht laden; alle beteiligten Plätze vor der ersten solchen Freigabe aktualisieren.
 
 Das Archiv dokumentiert auch zusätzliche Dateien. Es schreibt beliebige externe Dateipfade in Skripten nicht um und installiert keine Python-Pakete. Solche Laufzeitpfade/Umgebungen müssen wie bisher bewusst eingerichtet werden.
 
@@ -101,7 +107,7 @@ Eine explizite Platzzuordnung hat Vorrang vor dem zentralen Standard:
 
 Die zentrale Platzkennung lautet `Rechnername/Prüfplatzname`. Zwei Rechner mit gleich benanntem Prüfplatz erhalten dadurch getrennte Zuordnungen. Eine Umbenennung des Rechners ist eine neue Zuordnung. Das Fenster zeigt die zentral gespeicherten Zuordnungen; bearbeitet werden die lokal konfigurierten Plätze.
 
-![Platzzuordnung und lokale Entwicklung](https://github.com/bugtesterdani/Testumgebung/raw/1453bb9118dd8ac393c6fb0b7d4c03cc7630712b/docs/handbuch/bilder/21-programmzuordnung.png)
+![Platzzuordnung und lokale Entwicklung](https://github.com/bugtesterdani/Testumgebung/raw/d42aee8f1a2786fa2eeaf5ea5ea92f62b2a4b076/docs/handbuch/bilder/21-programmzuordnung.png)
 
 ## Übernahme und Versionshinweise
 
@@ -130,4 +136,4 @@ Reale Datenbankserver und betriebliche Repository-Anmeldung müssen zusätzlich 
 
 `build/coverage.ps1` richtet bei fehlendem `TESTUMGEBUNG_SVN_TEST_CLIENT` automatisch den Testclient SVN 1.15.0 unter `artifacts/tools/svn-tests/1.15.0` ein. Das Archiv wird vor dem Entpacken gegen die fest hinterlegte SHA-256-Prüfsumme geprüft. Auch bei vorhandenem Cache werden die Programme aus dem verifizierten Archiv neu entpackt und ihre Versionen geprüft. Download- oder Prüffehler brechen den Qualitätslauf ab; der SVN-Test wird dort nicht stillschweigend ausgelassen.
 
-Ein ausdrücklich gesetzter Testclient bleibt verwendbar. Direkte `dotnet test`-Aufrufe ohne Clientvariable überspringen weiterhin den SVN-Integrationstest mit ausgewiesenem Grund. Die Variable wird nach dem Qualitätslauf auf ihren ursprünglichen Wert zurückgesetzt. Das Testwerkzeug ist kein Bestandteil der produktiven Installation; seine Original-Lizenzhinweise sind im [Lizenzverzeichnis](https://github.com/bugtesterdani/Testumgebung/blob/1453bb9118dd8ac393c6fb0b7d4c03cc7630712b/licenses/third-party/svn-tests/1.15.0/NOTICE.md) hinterlegt.
+Ein ausdrücklich gesetzter Testclient bleibt verwendbar. Direkte `dotnet test`-Aufrufe ohne Clientvariable überspringen weiterhin den SVN-Integrationstest mit ausgewiesenem Grund. Die Variable wird nach dem Qualitätslauf auf ihren ursprünglichen Wert zurückgesetzt. Das Testwerkzeug ist kein Bestandteil der produktiven Installation; seine Original-Lizenzhinweise sind im [Lizenzverzeichnis](https://github.com/bugtesterdani/Testumgebung/blob/d42aee8f1a2786fa2eeaf5ea5ea92f62b2a4b076/licenses/third-party/svn-tests/1.15.0/NOTICE.md) hinterlegt.
