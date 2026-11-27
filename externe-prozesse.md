@@ -182,7 +182,7 @@ deaktivieren. Für Messwerkzeuge mit verlässlicher Aufräumregel gebunden verwe
 
 ## Mitgeliefertes Beispiel
 
-[prozess-python.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/d42aee8f1a2786fa2eeaf5ea5ea92f62b2a4b076/docs/beispiele/prozess-python.tproj.json) und [prozess-demo.py](https://github.com/bugtesterdani/Testumgebung/blob/d42aee8f1a2786fa2eeaf5ea5ea92f62b2a4b076/docs/beispiele/prozess-demo.py) zeigen einen Python-Aufruf pro Seriennummer ohne Hardwarezugriffe. Hauptvariable `SkriptDatei` vor dem Start auf den absoluten Pfad des Skripts setzen. `DemoExitcode = 0` ergibt PASS, andere Werte ergeben FAIL. **Auch im Simulationsmodus werden Prozessbausteine wirklich ausgeführt.** Daher nur bekannte Testprogramme verwenden.
+[prozess-python.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/32458ecb6b25901221fc809b69f3cd7c8e3284df/docs/beispiele/prozess-python.tproj.json) und [prozess-demo.py](https://github.com/bugtesterdani/Testumgebung/blob/32458ecb6b25901221fc809b69f3cd7c8e3284df/docs/beispiele/prozess-demo.py) zeigen einen Python-Aufruf pro Seriennummer ohne Hardwarezugriffe. Hauptvariable `SkriptDatei` vor dem Start auf den absoluten Pfad des Skripts setzen. `DemoExitcode = 0` ergibt PASS, andere Werte ergeben FAIL. **Auch im Simulationsmodus werden Prozessbausteine wirklich ausgeführt.** Daher nur bekannte Testprogramme verwenden.
 
 
 ## Dialoge ohne feste Pausen
