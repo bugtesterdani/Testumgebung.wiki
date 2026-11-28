@@ -87,5 +87,6 @@
 - [Testabdeckung und Wartbarkeit messen](https://github.com/bugtesterdani/Testumgebung/wiki/testabdeckung-und-wartbarkeit)
 - [Versionierte Prüfprogramme mit Git und SVN](https://github.com/bugtesterdani/Testumgebung/wiki/versionierte-pruefprogramme)
 - [Visuelle Blockprogrammierung](https://github.com/bugtesterdani/Testumgebung/wiki/visuelle-blockprogrammierung)
+- [Optionale Wartemusik bei Werkerinteraktionen](https://github.com/bugtesterdani/Testumgebung/wiki/werker-wartemusik)
 - [Werkerabbruch und Gesamtstatus ABORT](https://github.com/bugtesterdani/Testumgebung/wiki/werkerabbruch-und-ergebnis)
 - [Zwei Prüfplätze mit gemeinsamem Fertigungsauftrag](https://github.com/bugtesterdani/Testumgebung/wiki/zwei-pruefplaetze)
