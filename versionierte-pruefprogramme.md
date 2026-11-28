@@ -15,7 +15,7 @@ Die Migration ergänzt ausschließlich den Katalog. Sie verändert keine Prüfer
 
 Nach Aktivierung des Katalogs benötigt jede neue endgültige Freigabe einen Remote-Quellnachweis. Vorhandene Freigaben bleiben auswählbar. Neue Quellpakete benötigen die neue Software auch an den Produktivplätzen; ältere Paketleser können den zusätzlichen Nachweis nicht prüfen.
 
-![Programmquellen und Remote-Entwurf](https://github.com/bugtesterdani/Testumgebung/raw/2d085d5ee6fe0def09c04accfba509d3adca52cb/docs/handbuch/bilder/20-programmquellen.png)
+![Programmquellen und Remote-Entwurf](https://github.com/bugtesterdani/Testumgebung/raw/66da8855209d41a323f2b334750709329b7d1297/docs/handbuch/bilder/20-programmquellen.png)
 
 ## Git-/SVN-Client und Anmeldung
 
@@ -107,7 +107,7 @@ Eine explizite Platzzuordnung hat Vorrang vor dem zentralen Standard:
 
 Die zentrale Platzkennung lautet `Rechnername/Prüfplatzname`. Zwei Rechner mit gleich benanntem Prüfplatz erhalten dadurch getrennte Zuordnungen. Eine Umbenennung des Rechners ist eine neue Zuordnung. Das Fenster zeigt die zentral gespeicherten Zuordnungen; bearbeitet werden die lokal konfigurierten Plätze.
 
-![Platzzuordnung und lokale Entwicklung](https://github.com/bugtesterdani/Testumgebung/raw/2d085d5ee6fe0def09c04accfba509d3adca52cb/docs/handbuch/bilder/21-programmzuordnung.png)
+![Platzzuordnung und lokale Entwicklung](https://github.com/bugtesterdani/Testumgebung/raw/66da8855209d41a323f2b334750709329b7d1297/docs/handbuch/bilder/21-programmzuordnung.png)
 
 ## Übernahme und Versionshinweise
 
@@ -136,4 +136,4 @@ Reale Datenbankserver und betriebliche Repository-Anmeldung müssen zusätzlich 
 
 `build/coverage.ps1` richtet bei fehlendem `TESTUMGEBUNG_SVN_TEST_CLIENT` automatisch den Testclient SVN 1.15.0 unter `artifacts/tools/svn-tests/1.15.0` ein. Das Archiv wird vor dem Entpacken gegen die fest hinterlegte SHA-256-Prüfsumme geprüft. Auch bei vorhandenem Cache werden die Programme aus dem verifizierten Archiv neu entpackt und ihre Versionen geprüft. Download- oder Prüffehler brechen den Qualitätslauf ab; der SVN-Test wird dort nicht stillschweigend ausgelassen.
 
-Ein ausdrücklich gesetzter Testclient bleibt verwendbar. Direkte `dotnet test`-Aufrufe ohne Clientvariable überspringen weiterhin den SVN-Integrationstest mit ausgewiesenem Grund. Die Variable wird nach dem Qualitätslauf auf ihren ursprünglichen Wert zurückgesetzt. Das Testwerkzeug ist kein Bestandteil der produktiven Installation; seine Original-Lizenzhinweise sind im [Lizenzverzeichnis](https://github.com/bugtesterdani/Testumgebung/blob/2d085d5ee6fe0def09c04accfba509d3adca52cb/licenses/third-party/svn-tests/1.15.0/NOTICE.md) hinterlegt.
+Ein ausdrücklich gesetzter Testclient bleibt verwendbar. Direkte `dotnet test`-Aufrufe ohne Clientvariable überspringen weiterhin den SVN-Integrationstest mit ausgewiesenem Grund. Die Variable wird nach dem Qualitätslauf auf ihren ursprünglichen Wert zurückgesetzt. Das Testwerkzeug ist kein Bestandteil der produktiven Installation; seine Original-Lizenzhinweise sind im [Lizenzverzeichnis](https://github.com/bugtesterdani/Testumgebung/blob/66da8855209d41a323f2b334750709329b7d1297/licenses/third-party/svn-tests/1.15.0/NOTICE.md) hinterlegt.

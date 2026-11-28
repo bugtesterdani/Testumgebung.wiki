@@ -152,7 +152,7 @@ leere Parameterbeschreibung und ungeprüfter Eintrag).
 `CabJScriptCatalogSchemaTests` führt diese Prüfung in der Testsuite aus und
 prüft zusätzlich eindeutige IDs, Seitenintervalle und berechnete Statistik.
 Die Schemaprüfung benötigt PowerShell 7 (`pwsh`); die Einrichtung ist im
-[README](https://github.com/bugtesterdani/Testumgebung/blob/2d085d5ee6fe0def09c04accfba509d3adca52cb/README.md) beschrieben und in der CI geprüft.
+[README](https://github.com/bugtesterdani/Testumgebung/blob/66da8855209d41a323f2b334750709329b7d1297/README.md) beschrieben und in der CI geprüft.
 
 Die fachliche Prüfung aller Einträge ist abgeschlossen; bekannte
 Extraktionsfehler sind korrigiert. Nicht eindeutig belegte Regeln und
