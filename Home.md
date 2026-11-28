@@ -83,6 +83,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Prüfprogramm aus Releases in den Ablaufeditor laden](https://github.com/bugtesterdani/Testumgebung/wiki/pruefprogramm-aus-releases-laden)
 - [Releases über GitHub-Issues und Pull Requests](https://github.com/bugtesterdani/Testumgebung/wiki/release-ablauf)
 - [Release R10: 1.4.1](https://github.com/bugtesterdani/Testumgebung/wiki/release-r10-1.4.1)
+- [Release R11: 1.4.2](https://github.com/bugtesterdani/Testumgebung/wiki/release-r11-1.4.2)
 - [Release R9: 1.4.0](https://github.com/bugtesterdani/Testumgebung/wiki/release-r9-1.4.0)
 - [Sicherheitsprüfung und .NET-Laufzeit](https://github.com/bugtesterdani/Testumgebung/wiki/sicherheitsupdate-dotnet)
 - [Testabdeckung und Wartbarkeit messen](https://github.com/bugtesterdani/Testumgebung/wiki/testabdeckung-und-wartbarkeit)
