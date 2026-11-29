@@ -80,6 +80,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Abnahmeprotokoll Pilotstation (Etappe 11)](https://github.com/bugtesterdani/Testumgebung/wiki/pilot--abnahmeprotokoll)
 - [Mitgelieferter C++-Compiler und GDB](https://github.com/bugtesterdani/Testumgebung/wiki/portable-cpp-toolchain)
 - [Portable Python-Laufzeit](https://github.com/bugtesterdani/Testumgebung/wiki/portable-python)
+- [Aufrufenden Prüfplatz im Prüfprogramm auslesen](https://github.com/bugtesterdani/Testumgebung/wiki/pruefplatzvariable)
 - [Prüfprogramm aus Releases in den Ablaufeditor laden](https://github.com/bugtesterdani/Testumgebung/wiki/pruefprogramm-aus-releases-laden)
 - [Releases über GitHub-Issues und Pull Requests](https://github.com/bugtesterdani/Testumgebung/wiki/release-ablauf)
 - [Release R10: 1.4.1](https://github.com/bugtesterdani/Testumgebung/wiki/release-r10-1.4.1)
