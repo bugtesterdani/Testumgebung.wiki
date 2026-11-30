@@ -66,7 +66,7 @@ Grenzband geprüft. Beispiel: Normale Untergrenze 0 V, Abbruch-Untergrenze −0,
 
 ## Grenzkurven und vollständiger Zeitraum
 
-Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/8768c86ff5a4de1b42a564d213e4f6984f1c1c41/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
+Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/4982e1071809a0adf671fee6b24d97d9b085f2bd/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
 
 Jedes Grenzband muss den **gesamten eingestellten Zeitraum von 0 bis Messdauer** abdecken. Bei 10 s Messdauer muss die Grenzkurve bei 0 beginnen und mindestens bis 10 s reichen. Zwischen den Stützpunkten wird linear interpoliert; einzelne Punkte müssen nicht zu jedem Abfragetakt vorhanden sein. Ein zu spät beginnendes oder zu früh endendes Grenzband wird **vor der ersten Geräteabfrage** abgelehnt. Das gilt für jeden Kanal, auch wenn die Aufnahme wegen FAIL später früher endet. Es gibt keine stillschweigende Extrapolation.
 
@@ -93,7 +93,16 @@ Alle drei manuellen Bausteine in denselben Prüflingstest legen:
 
 1. **Messwertverlauf beginnen:** Kanäle/Grenzbänder wie oben angeben. Mit **Messdauer > 0** muss die Messung ebenfalls den ganzen Zeitraum 0..Dauer liefern; Grenzbänder werden beim Start entsprechend geprüft. `0` behält das bisherige manuelle Ende ohne fest vorgegebenes Zeitfenster bei.
 2. **Messpunkt ergänzen:** Datenquelle wie oben. **Zeit** ist ein Ausdruck in Sekunden; leer verwendet die Empfangszeit seit Aufnahmebeginn. Zeiten müssen streng steigen. Normale Grenzverletzungen werden sofort als FAIL festgehalten, auch wenn die Live-Anzeige gerade gedrosselt wird. Sie beenden die Aufnahme nicht und können durch spätere gute Werte nicht gelöscht werden.
-3. Bei erreichter eingestellter Dauer oder Zusatzabweichung liefert der Messpunktschritt das Ergebnis samt Kurven. Weitere Messpunktschritte für diese bereits beendete Aufnahme lesen keine Geräte/Werte mehr und bleiben unbewertet. Die umgebende selbst programmierte Wiederholung und deren Wartebausteine werden nicht automatisch verlassen. Für die automatische zeitliche Steuerung stattdessen den empfohlenen Aufnahmebaustein verwenden.
+3. Bei erreichter eingestellter Dauer oder Zusatzabweichung liefert der Messpunktschritt das Ergebnis samt Kurven. Für weitere Aufrufe derselben beendeten Aufnahme gilt **Aufruf nach Aufnahmeende**:
+   - **Automatisch** (Standard): Fragt derselbe Messpunktschritt die Aufnahme erneut ab, ergibt das **ERROR** mit angefordertem Prüflings-Exit. So endet eine Wiederholung auch dann, wenn die Dauer erreicht wurde, ohne dass das stabile Ziel erreicht ist. Ein anderer Messpunktschritt in gerader Schrittfolge bleibt wie bisher unbewertet; ein vorheriges FAIL bleibt erhalten. Die bestehende Auswahl **Nach Aufnahmeende** kann für diesen ignorierten Aufruf weiterhin einen Exit anfordern.
+   - **Ignorieren**: Bisheriges Verhalten, auch bei Wiederholungen: unbewertet, keine weitere Messung; der bestehende Schalter „Bei Aufnahmeende immer zur Prüflings-Exit-Gruppe“ beziehungsweise die entsprechende Auswahl bleibt wirksam. Diese Einstellung beendet eine selbst programmierte Endlosschleife nicht.
+   - **ERROR und Prüflings-Exit**: Jeder Aufruf einer bereits beendeten Aufnahme ergibt ERROR mit angefordertem Prüflings-Exit, auch durch einen anderen Messpunktschritt in gerader Folge.
+
+   Keiner dieser Aufrufe liest weitere Geräte/Werte oder aktualisiert „Vorzeitiges Ende“/„Stabiles Ziel“. Die Erkennung merkt sich die Schritt-IDs je Aufnahme und Prüfling, auch nach automatischem Aufnahmeende; ein Neustart mit derselben Aufnahmekennung beginnt mit leerer Abfragehistorie. Aktive oder pausierte Aufnahmen behalten ihr bisheriges Verhalten.
+
+   Der Prüflings-Exit wirkt nur im regulären Prüflingsablauf: Weitere reguläre Schritte dieses Prüflings werden übersprungen und seine Exit-Gruppe wird ausgeführt. Außerhalb eines Prüflings und innerhalb einer Exit-Gruppe bleibt es beim ERROR; dort beendet diese Absicherung allein keine Endlosschleife. Ein allgemeiner Schleifenwächter und die Absicherung des Werkerabbruchs sind separate Maßnahmen (P0-2/P0-3). Für automatische zeitliche Steuerung wird weiterhin der Aufnahmebaustein empfohlen.
+
+   Technischer Projektparameter: `AufrufNachAufnahmeende`. `NachAufnahmeende` ist bereits für die bestehende allgemeine Exit-Auswahl belegt und bleibt unverändert. Der Standard „Automatisch“ wird nicht zusätzlich gespeichert: Bestehende Projektdateien und Freigabe-Prüfsummen bleiben erhalten; die Absicherung gilt beim Ausführen auch für vorhandene Freigaben. Historische Ergebnisdaten werden nicht nachträglich verändert.
 4. **Verlauf beenden und bewerten:** Kennung freigeben und optional Details in eine Stringvariable schreiben. Ist die Kurve bereits beim beendenden Messpunktschritt gespeichert worden, wird keine zweite Kopie abgelegt. Ein zu früh beendetes Zeitfenster, ein fehlender Anfang bei 0 oder weniger als zwei normale Messpunkte erlauben kein PASS.
 
 Ohne festgelegtes Zeitfenster prüft **Mindestdauer** weiterhin die Zeit zwischen erstem und letztem Messpunkt; `0` bewertet nur den aufgezeichneten Abschnitt. Ein Punkt nach der eingestellten Dauer ist ungültig. Bei manuell vorgegebenen Zeiten für den Abschlusspunkt exakt die Dauer liefern; es wird kein fehlender Messwert extrapoliert.
@@ -113,7 +122,7 @@ Explizit eingetragene Zeitwerte werden unverändert ausgewertet. Während einer 
 keine Geräte und ergänzt keine Punkte. Der Verlauf und die bisherige Grenzbewertung bleiben erhalten.
 Die Pause gilt für manuell gesteuerte Aufnahmen zwischen einzelnen Messpunkten.
 
-Die [Demo mit simuliertem Spannungsmessgerät](https://github.com/bugtesterdani/Testumgebung/blob/8768c86ff5a4de1b42a564d213e4f6984f1c1c41/docs/beispiele/werkerkurve-messzeitpause.tproj.json) zeigt im Szenario **Kurve** eine dreisekündige Umschaltung.
+Die [Demo mit simuliertem Spannungsmessgerät](https://github.com/bugtesterdani/Testumgebung/blob/4982e1071809a0adf671fee6b24d97d9b085f2bd/docs/beispiele/werkerkurve-messzeitpause.tproj.json) zeigt im Szenario **Kurve** eine dreisekündige Umschaltung.
 
 ## Bei vorzeitigem Messende direkt zum Exit
 
@@ -146,7 +155,7 @@ Die vorhandenen Kurven-Speicheroptionen führen Messung und Grenzen zu Ergebnisd
 
 ## Direkt ladbares Beispiel
 
-[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/8768c86ff5a4de1b42a564d213e4f6984f1c1c41/docs/beispiele/grenzband-demo.tproj.json).
+[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/4982e1071809a0adf671fee6b24d97d9b085f2bd/docs/beispiele/grenzband-demo.tproj.json).
 
 ## Rohdatenformat und Anzeige (Ergebnisformat 2)
 
