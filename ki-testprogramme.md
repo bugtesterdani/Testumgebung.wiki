@@ -17,8 +17,8 @@ das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglic
 
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/4982e1071809a0adf671fee6b24d97d9b085f2bd/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/4982e1071809a0adf671fee6b24d97d9b085f2bd/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/8c31f7c06ad82f8f92dc365427f4bb5e4a8550a0/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/8c31f7c06ad82f8f92dc365427f4bb5e4a8550a0/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
@@ -106,6 +106,7 @@ in JSON-Strings. Quelltextzeilenumbrüche als `\n`, Anführungszeichen als `\"`.
 | `condition` | optionaler boolescher Eintrittsausdruck; Bedingungen liegen an Gruppen |
 | `repeat` | Wiederholungsobjekt |
 | `resultBeforeRepeat` | `Keep` oder `ResetToNResult`; betrifft Bewertung, nicht Variablen |
+| `loopWatchdogRounds` | optional: `0` = Schleifenwächter dieser Gruppe aus, `10..1000000` = eigene Grenze; weglassen = PC-Standard. Gilt nur für While/Until/Endless. |
 | `exit` | optionale Gruppe, die beim Verlassen auch bei Abbruch läuft |
 | `resources` | Liste abstrakter Ressourcennamen für Gruppenlocks |
 | `resourceTimeoutMs` | optionales Reservierungszeitlimit in Millisekunden |
@@ -115,6 +116,13 @@ in JSON-Strings. Quelltextzeilenumbrüche als `\n`, Anführungszeichen als `\"`.
 | `storage` | optionale Anzeige- und Speicherregeln |
 
 `repeat.mode`: `Once`, `Count`, `Duration`, `While`, `Until` oder `Endless`.
+Der [Schleifenwächter](https://github.com/bugtesterdani/Testumgebung/wiki/schleifenwaechter) beendet standardmäßig nach 1000
+Runden ohne Fortschritt mit ERROR; im regulären Prüfling wird dessen Exit
+angefordert. Bewertete Schritte, Geräte-/Messpunktzugriffe, wartende
+Werkerinteraktionen, mindestens 10 ms Engine-Zeit oder geänderte
+Bedingungsvariablen zählen als Fortschritt. Rechenschleifen sollen ihre
+Bedingungsvariable tatsächlich ändern; bloße Logs sind kein Fortschritt.
+Das Feld bei Standard nicht künstlich einfügen, damit alte Signaturen erhalten bleiben.
 `Count` benötigt `count >= 1`; `Duration` benötigt `durationMs > 0`;
 `While` und `Until` benötigen `expression`. `While` prüft vor der Iteration,
 `Until` danach. `stopWithinIteration` gilt für Duration: Frist zwischen Schritten
@@ -370,7 +378,7 @@ Keine separaten visuellen Koordinaten oder Scratch-Dateien erzeugen. Eine
 Wenn/Dann/Sonst-Vorlage speichert eine lokale Entscheidung über einen
 `wert.setzen`-Schritt, dann zwei bedingte Gruppen. Änderungen am ursprünglichen
 Eingang im Dann-Zweig dürfen nicht den Sonst-Zweig nachträglich aktivieren.
-[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/4982e1071809a0adf671fee6b24d97d9b085f2bd/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
+[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/8c31f7c06ad82f8f92dc365427f4bb5e4a8550a0/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
 und [Bedienung](https://github.com/bugtesterdani/Testumgebung/wiki/visuelle-blockprogrammierung).
 
 Die [Knotenansicht](https://github.com/bugtesterdani/Testumgebung/wiki/knotenansicht) verwendet dieselben strukturierten Gruppen
@@ -379,4 +387,4 @@ Bildschirmpositionen und Zoom sind kein Bestandteil der Projektdatei.
 
 ## LabJack-/RedLab-Ressourcen
 
-Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/4982e1071809a0adf671fee6b24d97d9b085f2bd/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.
+Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/8c31f7c06ad82f8f92dc365427f4bb5e4a8550a0/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.

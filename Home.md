@@ -87,6 +87,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Release R11: 1.4.2](https://github.com/bugtesterdani/Testumgebung/wiki/release-r11-1.4.2)
 - [Release R12: 1.4.3](https://github.com/bugtesterdani/Testumgebung/wiki/release-r12-1.4.3)
 - [Release R9: 1.4.0](https://github.com/bugtesterdani/Testumgebung/wiki/release-r9-1.4.0)
+- [Schleifenwächter gegen Wiederholungen ohne Fortschritt](https://github.com/bugtesterdani/Testumgebung/wiki/schleifenwaechter)
 - [Sicherheitsprüfung und .NET-Laufzeit](https://github.com/bugtesterdani/Testumgebung/wiki/sicherheitsupdate-dotnet)
 - [Testabdeckung und Wartbarkeit messen](https://github.com/bugtesterdani/Testumgebung/wiki/testabdeckung-und-wartbarkeit)
 - [Versionierte Prüfprogramme mit Git und SVN](https://github.com/bugtesterdani/Testumgebung/wiki/versionierte-pruefprogramme)
