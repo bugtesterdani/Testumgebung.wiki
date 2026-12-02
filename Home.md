@@ -47,6 +47,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Eigene Geräte im Projekt](https://github.com/bugtesterdani/Testumgebung/wiki/eigene-geraete)
 - [Lokaler Entra-Anmeldedienst](https://github.com/bugtesterdani/Testumgebung/wiki/entra-dienst)
 - [Entra-Registrierung und Zugang einrichten](https://github.com/bugtesterdani/Testumgebung/wiki/entra-registrierung)
+- [Bedienbare Oberfläche bei hoher Engine-Ereignislast](https://github.com/bugtesterdani/Testumgebung/wiki/ereignispumpe)
 - [Externe Programme, Python-Skripte und DLL-Main aufrufen](https://github.com/bugtesterdani/Testumgebung/wiki/externe-prozesse)
 - [Prüfplatz-Fernverwaltung](https://github.com/bugtesterdani/Testumgebung/wiki/fernverwaltung)
 - [Reale Geräte einbinden (Etappe 10)](https://github.com/bugtesterdani/Testumgebung/wiki/geraete)
