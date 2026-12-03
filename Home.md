@@ -87,6 +87,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Release R10: 1.4.1](https://github.com/bugtesterdani/Testumgebung/wiki/release-r10-1.4.1)
 - [Release R11: 1.4.2](https://github.com/bugtesterdani/Testumgebung/wiki/release-r11-1.4.2)
 - [Release R12: 1.4.3](https://github.com/bugtesterdani/Testumgebung/wiki/release-r12-1.4.3)
+- [Release R13: 1.4.4](https://github.com/bugtesterdani/Testumgebung/wiki/release-r13-1.4.4)
 - [Release R9: 1.4.0](https://github.com/bugtesterdani/Testumgebung/wiki/release-r9-1.4.0)
 - [Schleifenwächter gegen Wiederholungen ohne Fortschritt](https://github.com/bugtesterdani/Testumgebung/wiki/schleifenwaechter)
 - [Sicherer Gerätezustand nach Laufende und beim Beenden](https://github.com/bugtesterdani/Testumgebung/wiki/sicherer-geraetezustand)
