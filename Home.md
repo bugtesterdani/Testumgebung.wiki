@@ -53,6 +53,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Reale Geräte einbinden (Etappe 10)](https://github.com/bugtesterdani/Testumgebung/wiki/geraete)
 - [Vorbereitung der öffentlichen GitHub-Freigabe](https://github.com/bugtesterdani/Testumgebung/wiki/github-veroeffentlichung)
 - [GitHub, Wiki und automatische MSIX-Releases](https://github.com/bugtesterdani/Testumgebung/wiki/github)
+- [Abschaltsequenz am Prüfplatz einrichten](https://github.com/bugtesterdani/Testumgebung/wiki/handbuch--abschaltsequenz)
 - [Handbuch für Administratoren](https://github.com/bugtesterdani/Testumgebung/wiki/handbuch--administrator)
 - [Benutzerhandbuch Testumgebung](https://github.com/bugtesterdani/Testumgebung/wiki/handbuch--benutzerhandbuch)
 - [Bildnachweis](https://github.com/bugtesterdani/Testumgebung/wiki/handbuch--bilder--README)

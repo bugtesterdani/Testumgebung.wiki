@@ -89,3 +89,7 @@ Anzeigegrenzen beschreibt die [Ereignispumpe](https://github.com/bugtesterdani/T
 | `TESTUMGEBUNG_CXX` | fester C++-Compiler (cl.exe, clang++, g++) |
 | `TESTUMGEBUNG_ERGEBNISSE` | Ergebnisordner, solange keine Einstellungsdatei existiert |
 | `TESTUMGEBUNG_DB=aus` | ohne Datenbank, solange keine Einstellungsdatei existiert |
+
+## Abschaltsequenz je Prüfplatz
+
+Siehe [Abschaltsequenz einrichten und testen](https://github.com/bugtesterdani/Testumgebung/wiki/handbuch--abschaltsequenz).
