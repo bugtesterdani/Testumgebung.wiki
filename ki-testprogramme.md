@@ -17,8 +17,8 @@ das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglic
 
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/3123bd1f731322f30758bd714c44ead4de1b2c14/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/3123bd1f731322f30758bd714c44ead4de1b2c14/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/cc164255e3bd65f3a26e3e6f6bca715001fa6868/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/cc164255e3bd65f3a26e3e6f6bca715001fa6868/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
@@ -331,6 +331,13 @@ alle aktuellen `BlockCatalog.Default`-Beschreibungen in `docs/ki/bausteinkatalog
 Die Tests vergleichen die mitgelieferte Referenz mit dem echten Katalog und prüfen
 das Beispiel mit dem echten Serializer. Bei Änderungen an Parametern oder
 Softwarefunktionen Anleitung, Referenz und Beispieldatei zusammen aktualisieren.
+Der allgemeine Schrittparameter `MaximaleDauer` ist eine Sekundenangabe als Text.
+Fehlend oder leer übernimmt den Prüfplatz-Standard (standardmäßig 0); der explizite Wert
+`"0"` deaktiviert das Limit. Nur aktive Schrittzeit zählt. Ohne eigene Dauer den Parameter
+weglassen, damit bestehende Projektdateien und Signaturen unverändert bleiben.
+Eine Zeitüberschreitung erzeugt ERROR und im Prüfling einen Exit; ein nicht reagierender
+Schritt kann nach der Karenz die PC-weite Notabschaltung auslösen.
+
 Das JSON ist ein Bausteinkatalog, kein vollständiges JSON Schema und kein Beweis
 für Laufzeitkompatibilität eines erzeugten Projekts.
 
@@ -378,7 +385,7 @@ Keine separaten visuellen Koordinaten oder Scratch-Dateien erzeugen. Eine
 Wenn/Dann/Sonst-Vorlage speichert eine lokale Entscheidung über einen
 `wert.setzen`-Schritt, dann zwei bedingte Gruppen. Änderungen am ursprünglichen
 Eingang im Dann-Zweig dürfen nicht den Sonst-Zweig nachträglich aktivieren.
-[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/3123bd1f731322f30758bd714c44ead4de1b2c14/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
+[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/cc164255e3bd65f3a26e3e6f6bca715001fa6868/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
 und [Bedienung](https://github.com/bugtesterdani/Testumgebung/wiki/visuelle-blockprogrammierung).
 
 Die [Knotenansicht](https://github.com/bugtesterdani/Testumgebung/wiki/knotenansicht) verwendet dieselben strukturierten Gruppen
@@ -387,4 +394,4 @@ Bildschirmpositionen und Zoom sind kein Bestandteil der Projektdatei.
 
 ## LabJack-/RedLab-Ressourcen
 
-Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/3123bd1f731322f30758bd714c44ead4de1b2c14/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.
+Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/cc164255e3bd65f3a26e3e6f6bca715001fa6868/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.
