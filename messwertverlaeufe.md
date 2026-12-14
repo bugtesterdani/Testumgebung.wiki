@@ -66,7 +66,7 @@ Grenzband geprüft. Beispiel: Normale Untergrenze 0 V, Abbruch-Untergrenze −0,
 
 ## Grenzkurven und vollständiger Zeitraum
 
-Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/7e78b9f0e4c1ff519577c7730b512364663383bd/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
+Unter **Kurven** eine Kurve mit Kanälen **Untergrenze** und **Obergrenze** und der Einheit der Messgröße anlegen. Vorhandener numerischer Generator/Formeleditor und CSV-Import können verwendet werden. [CSV-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/3e76891538af2a7c22ec5028831d7b31c9698511/docs/beispiele/grenzband-spannung.csv): erste Spalte als Zeit in Sekunden, restliche Spalten als die beiden Kanäle zuordnen. Die Vorlage reicht bis 1 s; für längere Aufnahmen Zeitpunkte entsprechend erweitern.
 
 Jedes Grenzband muss den **gesamten eingestellten Zeitraum von 0 bis Messdauer** abdecken. Bei 10 s Messdauer muss die Grenzkurve bei 0 beginnen und mindestens bis 10 s reichen. Zwischen den Stützpunkten wird linear interpoliert; einzelne Punkte müssen nicht zu jedem Abfragetakt vorhanden sein. Ein zu spät beginnendes oder zu früh endendes Grenzband wird **vor der ersten Geräteabfrage** abgelehnt. Das gilt für jeden Kanal, auch wenn die Aufnahme wegen FAIL später früher endet. Es gibt keine stillschweigende Extrapolation.
 
@@ -122,7 +122,7 @@ Explizit eingetragene Zeitwerte werden unverändert ausgewertet. Während einer 
 keine Geräte und ergänzt keine Punkte. Der Verlauf und die bisherige Grenzbewertung bleiben erhalten.
 Die Pause gilt für manuell gesteuerte Aufnahmen zwischen einzelnen Messpunkten.
 
-Die [Demo mit simuliertem Spannungsmessgerät](https://github.com/bugtesterdani/Testumgebung/blob/7e78b9f0e4c1ff519577c7730b512364663383bd/docs/beispiele/werkerkurve-messzeitpause.tproj.json) zeigt im Szenario **Kurve** eine dreisekündige Umschaltung.
+Die [Demo mit simuliertem Spannungsmessgerät](https://github.com/bugtesterdani/Testumgebung/blob/3e76891538af2a7c22ec5028831d7b31c9698511/docs/beispiele/werkerkurve-messzeitpause.tproj.json) zeigt im Szenario **Kurve** eine dreisekündige Umschaltung.
 
 ## Bei vorzeitigem Messende direkt zum Exit
 
@@ -155,7 +155,7 @@ Die vorhandenen Kurven-Speicheroptionen führen Messung und Grenzen zu Ergebnisd
 
 ## Direkt ladbares Beispiel
 
-[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/7e78b9f0e4c1ff519577c7730b512364663383bd/docs/beispiele/grenzband-demo.tproj.json).
+[Grenzband-Demo ohne Hardware](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-grenzband-demo) enthält vier auswählbare Fälle einschließlich 3,999 V, vorzeitigem Ende bei 3,599 V und einer Live-Kurve aus sechs Einzelpunkten. [Projektdatei öffnen/herunterladen](https://github.com/bugtesterdani/Testumgebung/blob/3e76891538af2a7c22ec5028831d7b31c9698511/docs/beispiele/grenzband-demo.tproj.json).
 
 ## Rohdatenformat und Anzeige (Ergebnisformat 2)
 
