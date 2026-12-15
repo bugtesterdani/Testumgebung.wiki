@@ -60,6 +60,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Handbuch für Entwickler](https://github.com/bugtesterdani/Testumgebung/wiki/handbuch--entwickler)
 - [Handbuch für Werker](https://github.com/bugtesterdani/Testumgebung/wiki/handbuch--werker)
 - [Handbuch: Eigene C#-DLLs einbinden](https://github.com/bugtesterdani/Testumgebung/wiki/handbuch-csharp-dll)
+- [Optionaler Hardware-Watchdog (P4-1)](https://github.com/bugtesterdani/Testumgebung/wiki/hardware-watchdog)
 - [Installation und Pilotbetrieb](https://github.com/bugtesterdani/Testumgebung/wiki/installation)
 - [KI-Anleitung: Alte Prüfprogramme in die Testumgebung übertragen](https://github.com/bugtesterdani/Testumgebung/wiki/ki-testprogramme)
 - [Knotenansicht: Verbinden, Zoomen und Debuggen](https://github.com/bugtesterdani/Testumgebung/wiki/knotenansicht)
