@@ -17,8 +17,8 @@ das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglic
 
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/95b04280ec1850a5effb039432baff2bff094b56/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/95b04280ec1850a5effb039432baff2bff094b56/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/ebfb6a8bf3522671d7a747931417abfc0aadddea/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/ebfb6a8bf3522671d7a747931417abfc0aadddea/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
@@ -86,6 +86,9 @@ Vorhandensein implementiert daher kein neues Verhalten.
 | `loop` | Gruppenobjekt, üblicherweise mit `repeat.mode = Endless` |
 | `finalization` | Gruppenobjekt für Abschluss und Abbruchbehandlung |
 | `simulation` | Simulationsressourcen; keine produktive Gerätezuordnung |
+| `operatorViews` | optional: eingebettete HTML-Werkeransichten [{name, files:[{path, data}]}]; data ist Base64 |
+| `programOperatorView` | optional: Name einer eingebetteten programmweiten Ansicht |
+| `programOperatorViewLiveData` | optional: false deaktiviert LiveData; Standard true |
 
 `init`, `loop` und `finalization` müssen vorhanden sein, auch wenn `children` leer
 ist. In diesen direkt typisierten Gruppenobjekten wird kein `art` benötigt.
@@ -94,6 +97,15 @@ Gruppen oder `schritt` für Einzelschritte. IDs müssen im gesamten Ablauf einde
 sein, einschließlich Hauptablauf-ID `main`, Exit-Gruppen und Untergruppen.
 Keine Kommentare, trailing commas, NaN/Infinity oder unmaskierte Zeilenumbrüche
 in JSON-Strings. Quelltextzeilenumbrüche als `\n`, Anführungszeichen als `\"`.
+
+HTML-Werkeransichten sind Teil der Projektdatei und Freigabe. Jede Ansicht benötigt
+`index.html` an der Wurzel. Nur relative, mit / getrennte Dateipfade; keine
+leeren Segmente, .. oder Laufwerksbuchstaben. Erlaubt: .html, .css, .js, .mjs,
+.json, .svg, .png, .jpg, .jpeg, .webp, .gif, .woff2, .woff, .ttf. Maximal
+5 MiB pro Datei und 20 MiB pro Ansicht. Externe HTTP(S)- und //-Referenzen
+werden als Warnung gemeldet. Ein Schritt kann optional `operatorView` mit
+dem Namen der eingebetteten Ansicht setzen. H1 speichert die Dateien und
+Referenzen; Darstellung und Interaktionen folgen H2–H4. Siehe [HTML-Werkeransichten](https://github.com/bugtesterdani/Testumgebung/wiki/html-werkeransichten).
 
 ### Gruppen
 
@@ -385,7 +397,7 @@ Keine separaten visuellen Koordinaten oder Scratch-Dateien erzeugen. Eine
 Wenn/Dann/Sonst-Vorlage speichert eine lokale Entscheidung über einen
 `wert.setzen`-Schritt, dann zwei bedingte Gruppen. Änderungen am ursprünglichen
 Eingang im Dann-Zweig dürfen nicht den Sonst-Zweig nachträglich aktivieren.
-[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/95b04280ec1850a5effb039432baff2bff094b56/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
+[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/ebfb6a8bf3522671d7a747931417abfc0aadddea/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
 und [Bedienung](https://github.com/bugtesterdani/Testumgebung/wiki/visuelle-blockprogrammierung).
 
 Die [Knotenansicht](https://github.com/bugtesterdani/Testumgebung/wiki/knotenansicht) verwendet dieselben strukturierten Gruppen
@@ -394,4 +406,4 @@ Bildschirmpositionen und Zoom sind kein Bestandteil der Projektdatei.
 
 ## LabJack-/RedLab-Ressourcen
 
-Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/95b04280ec1850a5effb039432baff2bff094b56/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.
+Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/ebfb6a8bf3522671d7a747931417abfc0aadddea/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.
