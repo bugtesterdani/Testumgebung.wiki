@@ -17,8 +17,8 @@ das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglic
 
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/32cb24359929f02e8998f1adf9730454fce028ad/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/32cb24359929f02e8998f1adf9730454fce028ad/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/f64007d82e285627c25b1922cbefdabdcb61a8e8/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/f64007d82e285627c25b1922cbefdabdcb61a8e8/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
@@ -396,7 +396,7 @@ Keine separaten visuellen Koordinaten oder Scratch-Dateien erzeugen. Eine
 Wenn/Dann/Sonst-Vorlage speichert eine lokale Entscheidung über einen
 `wert.setzen`-Schritt, dann zwei bedingte Gruppen. Änderungen am ursprünglichen
 Eingang im Dann-Zweig dürfen nicht den Sonst-Zweig nachträglich aktivieren.
-[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/32cb24359929f02e8998f1adf9730454fce028ad/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
+[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/f64007d82e285627c25b1922cbefdabdcb61a8e8/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
 und [Bedienung](https://github.com/bugtesterdani/Testumgebung/wiki/visuelle-blockprogrammierung).
 
 Die [Knotenansicht](https://github.com/bugtesterdani/Testumgebung/wiki/knotenansicht) verwendet dieselben strukturierten Gruppen
@@ -405,13 +405,13 @@ Bildschirmpositionen und Zoom sind kein Bestandteil der Projektdatei.
 
 ## LabJack-/RedLab-Ressourcen
 
-Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/32cb24359929f02e8998f1adf9730454fce028ad/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.
+Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/f64007d82e285627c25b1922cbefdabdcb61a8e8/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.
 
 ## Eigene Werkeroberfläche (HTML)
 
-Die [Vorlage](https://github.com/bugtesterdani/Testumgebung/blob/32cb24359929f02e8998f1adf9730454fce028ad/docs/beispiele/werkeransicht/standard/index.html) enthält HTML, CSS und
+Die [Vorlage](https://github.com/bugtesterdani/Testumgebung/blob/f64007d82e285627c25b1922cbefdabdcb61a8e8/docs/beispiele/werkeransicht/standard/index.html) enthält HTML, CSS und
 JavaScript ohne externe Abhängigkeiten. Die Beispieldatei
-[werkeransicht-demo.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/32cb24359929f02e8998f1adf9730454fce028ad/docs/beispiele/werkeransicht-demo.tproj.json) enthält
+[werkeransicht-demo.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/f64007d82e285627c25b1922cbefdabdcb61a8e8/docs/beispiele/werkeransicht-demo.tproj.json) enthält
 Programm- und Schrittansicht; das Szenario liefert die Eingaben ohne Prüfplatz.
 
 1. Vorlage in einen Arbeitsordner kopieren, HTML/CSS/JS bearbeiten. Im Browser
