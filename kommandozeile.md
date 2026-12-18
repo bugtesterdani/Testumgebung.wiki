@@ -149,7 +149,7 @@ werden ausgegeben. Dateifehler: Exitcode 2, Projektprüfung: Exitcode 1.
 ```
 
 Das ist ein Ausschnitt eines Szenarios; vollständiges Beispiel:
-[werkeransicht-demo.tsim.json](https://github.com/bugtesterdani/Testumgebung/blob/2f59f72ada08638e9b3c856c1fa7e1b9892d2da0/docs/beispiele/werkeransicht-demo.tsim.json).
+[werkeransicht-demo.tsim.json](https://github.com/bugtesterdani/Testumgebung/blob/a1d77bd017cf6b7dac07b945a9bfa550cd6d3a69/docs/beispiele/werkeransicht-demo.tsim.json).
 Nachrichten werden je Ausführung des Warte-Schritts gesendet; afterSeconds
 in Echtzeit ab Eintritt in die Nachrichten-Wartefunktion (nach Öffnen der konfigurierten Ansicht), 0 synchron vor dem Abholen. viewData prüft den letzten JSON-Objektstand je Ansicht.
 check prüft fehlende Ansichten, erreichbare Zuordnungen und externe Verweise.
