@@ -24,7 +24,7 @@ Anmelden (oben rechts) mit dem Recht **Entwickeln**. Die Entwickleransicht öffn
 
 Rechtsklick auf einen Schritt, eine Gruppe oder einen Abschnitt markiert zuerst genau diesen Knoten und öffnet das gemeinsame Menü. Das gilt im Ablaufbaum, in der Block-/Grafikansicht und für die dort verfügbaren Aktionen im Debug-Baum. Alternativ öffnet die **Menütaste** oder **Umschalt+F10** das Menü für den ausgewählten Knoten. ESC schließt es, ohne einen Werkerabbruch auszulösen. Eingabefelder behalten ihr normales Text-Kontextmenü.
 
-![Kontextmenü am ausgewählten Ablaufknoten mit Einfügen nach und vor einem Schritt und den Palettenkategorien](https://github.com/bugtesterdani/Testumgebung/raw/a1d77bd017cf6b7dac07b945a9bfa550cd6d3a69/docs/handbuch/bilder/knoten-kontextmenue.png)
+![Kontextmenü am ausgewählten Ablaufknoten mit Einfügen nach und vor einem Schritt und den Palettenkategorien](https://github.com/bugtesterdani/Testumgebung/raw/fa7f09f7d841abb2de801458dacb6a3538245382/docs/handbuch/bilder/knoten-kontextmenue.png)
 
 *Illustration der Menüführung; die tatsächliche Palette richtet sich nach den verfügbaren Bausteinen.*
 
@@ -472,5 +472,6 @@ die übliche Rückfrage bei ungespeicherten Änderungen. Im Debug-Baum und über
 **Aktuelle Position im Editor** ist der Sprung ebenfalls verfügbar, auch während
 des Laufs. Der Sprung selbst ändert den Ablauf nicht.
 
-Für A2 (Betrachter der Ablaufaufzeichnung): dieselbe Navigation ist als
-Folgeerweiterung vorgesehen.
+## Navigation aus Prüfmeldungen, Versionsvergleich und Ablaufaufzeichnung
+
+Im Kontextmenü einer konkreten Prüfmeldung, einer Änderung im Release-Vergleich oder einer Zeile der Ablaufaufzeichnung steht **Im Ablaufeditor anzeigen** zur Verfügung, wenn die Knoten-ID und Herkunft bekannt sind. Bei entfernten Knoten verwendet der Vergleich die Vergleichsbasis; bei neuen und geänderten Knoten den gewählten Stand. Ein Doppelklick springt ebenfalls zum Knoten. Über das Kontextmenü können außerdem die Zeile und der Ablaufpfad kopiert werden. Der Flugschreiber nutzt die Lauf-Metadaten des Aufzeichnungskopfs. Allgemeine Meldungen und ältere Dateien ohne Herkunft bieten keinen Sprung an. Entwicklerrechte und Versionsprüfung gelten wie bei Protokoll und Ergebnissen.
