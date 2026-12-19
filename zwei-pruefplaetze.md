@@ -6,7 +6,7 @@ Ein Fertigungsauftrag wird einmal ausgewertet. Beide Seiten verwenden das dadurc
 
 Die ausgewählte Programmversion bleibt für die gesamte gemeinsame Sitzung bestehen. Eine später neu freigegebene Version wird beim nächsten gemeinsamen Auftrag berücksichtigt.
 
-![Gemeinsame Ansicht mit zwei aktiven Seriennummerneingaben](https://github.com/bugtesterdani/Testumgebung/raw/0fbb21011b062e90854a69c7d3dbb1fcef215799/docs/handbuch/bilder/14-zwei-pruefplaetze.png)
+![Gemeinsame Ansicht mit zwei aktiven Seriennummerneingaben](https://github.com/bugtesterdani/Testumgebung/raw/2dc40a54c7b4a89a33b70751a80b9af76690242f/docs/handbuch/bilder/14-zwei-pruefplaetze.png)
 
 Die Abbildung zeigt einen überprüften WPF-Anzeigezustand mit Beispieldaten. Beide Eingaben sind gleichzeitig sichtbar; eine Bestätigung beantwortet nur die zugehörige Seite.
 
@@ -59,4 +59,4 @@ Anschließend den Fertigungsauftrag erneut scannen und gemeinsam starten. Die Au
 
 ## Beispielprojekt
 
-[zwei-pruefplaetze.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/0fbb21011b062e90854a69c7d3dbb1fcef215799/docs/beispiele/zwei-pruefplaetze.tproj.json) zeigt die komplette Folge mit einer simulierten Bewertung. Es benötigt keine C#-DLL und keine realen Messgeräte. Für einen schnellen Versuch zwei Prüfplätze mit diesem Projekt verwenden und eindeutige Auswahl erlauben; A123 kann dann als gemeinsamer Auftrag gestartet werden. Die Bewertung ersetzt keine echte Messung. Für den produktiven Ablauf den Schritt **Simulierte Prüfung** durch die eigenen Prüfungen ersetzen.
+[zwei-pruefplaetze.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/2dc40a54c7b4a89a33b70751a80b9af76690242f/docs/beispiele/zwei-pruefplaetze.tproj.json) zeigt die komplette Folge mit einer simulierten Bewertung. Es benötigt keine C#-DLL und keine realen Messgeräte. Für einen schnellen Versuch zwei Prüfplätze mit diesem Projekt verwenden und eindeutige Auswahl erlauben; A123 kann dann als gemeinsamer Auftrag gestartet werden. Die Bewertung ersetzt keine echte Messung. Für den produktiven Ablauf den Schritt **Simulierte Prüfung** durch die eigenen Prüfungen ersetzen.

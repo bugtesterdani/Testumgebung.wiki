@@ -149,7 +149,7 @@ werden ausgegeben. Dateifehler: Exitcode 2, Projektprüfung: Exitcode 1.
 ```
 
 Das ist ein Ausschnitt eines Szenarios; vollständiges Beispiel:
-[werkeransicht-demo.tsim.json](https://github.com/bugtesterdani/Testumgebung/blob/0fbb21011b062e90854a69c7d3dbb1fcef215799/docs/beispiele/werkeransicht-demo.tsim.json).
+[werkeransicht-demo.tsim.json](https://github.com/bugtesterdani/Testumgebung/blob/2dc40a54c7b4a89a33b70751a80b9af76690242f/docs/beispiele/werkeransicht-demo.tsim.json).
 Nachrichten werden je Ausführung des Warte-Schritts gesendet; afterSeconds
 in Echtzeit ab Eintritt in die Nachrichten-Wartefunktion (nach Öffnen der konfigurierten Ansicht), 0 synchron vor dem Abholen. viewData prüft den letzten JSON-Objektstand je Ansicht.
 check prüft fehlende Ansichten, erreichbare Zuordnungen und externe Verweise.
@@ -172,4 +172,4 @@ Die Vorschau ist nicht mit einem realen Prüflauf verbunden.
 
 `simulate <Szenario> --aufzeichnung <Datei>` schreibt zusätzlich eine JSONL-Datei.
 `test <Pfad> --aufzeichnung <Ordner>` schreibt je simuliertem Szenario eine separate Datei.
-Die Exitcodes bleiben unverändert. KI-Agenten können die JSONL-Datei verwenden, um Variablenänderungen, Bedingungen, Gerätezugriffe und die Ereignisfolge eines fehlgeschlagenen Szenarios nachzuvollziehen. Die Aufzeichnung ist kein freigegebenes Ergebnis. Siehe [Ablaufaufzeichnung](https://github.com/bugtesterdani/Testumgebung/wiki/ablaufaufzeichnung).
+Die Exitcodes bleiben unverändert. Neue Dateien tragen den Prüfprogrammnamen aus der Projektdefinition und die Version im Aufzeichnungskopf; mit Entwicklerrecht lassen sich konkrete Ereignisse im Desktop-Betrachter zum Ablaufeditor navigieren. KI-Agenten können die JSONL-Datei verwenden, um Variablenänderungen, Bedingungen, Gerätezugriffe und die Ereignisfolge eines fehlgeschlagenen Szenarios nachzuvollziehen. Die Aufzeichnung ist kein freigegebenes Ergebnis. Siehe [Ablaufaufzeichnung](https://github.com/bugtesterdani/Testumgebung/wiki/ablaufaufzeichnung).

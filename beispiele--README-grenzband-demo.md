@@ -1,6 +1,6 @@
 # Beispiel zu PR #76: Live-Messkurve mit Grenzband
 
-**Projektdatei:** [grenzband-demo.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/0fbb21011b062e90854a69c7d3dbb1fcef215799/docs/beispiele/grenzband-demo.tproj.json)
+**Projektdatei:** [grenzband-demo.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/2dc40a54c7b4a89a33b70751a80b9af76690242f/docs/beispiele/grenzband-demo.tproj.json)
 
 Das Beispiel benötigt einen Build aus **PR #76** oder eine spätere Version mit den Messwertverlauf-Bausteinen. Alle Werte entstehen im Projekt; zusätzliche Geräte, Skripte und Bibliotheken werden nicht benötigt.
 
@@ -9,12 +9,12 @@ Das Beispiel benötigt einen Build aus **PR #76** oder eine spätere Version mit
 1. Eine laufende Prüfung beziehungsweise aktive Auftragsauswahl vorher beenden. Als Entwickler anmelden, den **Ablaufeditor** öffnen und über **Projekt öffnen** die Projektdatei laden.
 2. **Simulation starten** wählen und anschließend links zu **Prüfen** wechseln. Für diese lokale Demonstration ist keine Release-Freigabe erforderlich.
 3. Die Demo-Seriennummer `DEMO-001` übernehmen oder eine eigene eingeben.
-4. Einen der vier Fälle auswählen. Während der Aufnahme die Live-Kurve in der Werkeransicht beobachten.
+4. Einen der vier Fälle auswählen. Während der Aufnahme die Live-Kurve in der Werkeransicht beobachten. Die native Anzeige aktualisiert regulär alle 500 ms (PC-weit einstellbar); erste Grenzverletzung und Endstand werden sofort verarbeitet. Zoomen zeigt die tatsächlichen Messpunktmarker, wenn sie ausreichend weit auseinanderliegen.
 5. Am letzten Hinweis Kurve und Protokoll ansehen und bestätigen. Das Projekt führt genau einen Prüfling durch; zum nächsten Vergleich erneut starten.
 
 ## Fälle und erwartete Ergebnisse
 
-Das eingebettete Grenzband `demo-spannungsband@1` hat die Stützpunkte **0 s und 5 s**, jeweils Untergrenze **4 V** und Obergrenze **6 V**. Es deckt den gesamten Zeitraum ab. Die bereits eingebetteten Grenzen liegen zusätzlich als lesbare [CSV-Vorlage](https://github.com/bugtesterdani/Testumgebung/blob/0fbb21011b062e90854a69c7d3dbb1fcef215799/docs/beispiele/grenzband-demo-grenzen.csv) bei; ein erneuter Import ist für den Start nicht nötig. Zusatzabweichung ist **10 %**: vorzeitiges Aufnahmeende unter **3,6 V** beziehungsweise über **6,6 V**.
+Das eingebettete Grenzband `demo-spannungsband@1` hat die Stützpunkte **0 s und 5 s**, jeweils Untergrenze **4 V** und Obergrenze **6 V**. Es deckt den gesamten Zeitraum ab. Die bereits eingebetteten Grenzen liegen zusätzlich als lesbare [CSV-Vorlage](https://github.com/bugtesterdani/Testumgebung/blob/2dc40a54c7b4a89a33b70751a80b9af76690242f/docs/beispiele/grenzband-demo-grenzen.csv) bei; ein erneuter Import ist für den Start nicht nötig. Zusatzabweichung ist **10 %**: vorzeitiges Aufnahmeende unter **3,6 V** beziehungsweise über **6,6 V**.
 
 | Auswahl | Daten | Aufnahme | Erwartung |
 | --- | --- | --- | --- |
@@ -41,4 +41,4 @@ Weitere Einzelheiten: [Messwertverläufe und Grenzbandprüfung](https://github.c
 
 ## Kondensatorladung mit simuliertem Netzteil und Spannungsmessgerät
 
-Ein weiteres [ausführbares Projekt](https://github.com/bugtesterdani/Testumgebung/blob/0fbb21011b062e90854a69c7d3dbb1fcef215799/docs/beispiele/kondensatorladung-demo.tproj.json) zeigt die Ladung eines 0,1-F-Kondensators bei 0,1 A bis 5 V. Die Spannung wird alle 200 ms über einen separaten simulierten DMM-Kanal gelesen und gegen eine zeitabhängige Sollkurve bewertet. [Anleitung und Modellgrenzen](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-kondensatorladung).
+Ein weiteres [ausführbares Projekt](https://github.com/bugtesterdani/Testumgebung/blob/2dc40a54c7b4a89a33b70751a80b9af76690242f/docs/beispiele/kondensatorladung-demo.tproj.json) zeigt die Ladung eines 0,1-F-Kondensators bei 0,1 A bis 5 V. Die Spannung wird alle 200 ms über einen separaten simulierten DMM-Kanal gelesen und gegen eine zeitabhängige Sollkurve bewertet. [Anleitung und Modellgrenzen](https://github.com/bugtesterdani/Testumgebung/wiki/beispiele--README-kondensatorladung).
