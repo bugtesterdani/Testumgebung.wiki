@@ -1,6 +1,6 @@
 # Releases über GitHub-Issues und Pull Requests
 
-Versionsbezogene Release Notes werden direkt im GitHub-Release erzeugt. Die historische Übersicht im [CHANGELOG](https://github.com/bugtesterdani/Testumgebung/blob/94005daf4811517fab714885e280fb551bc568a9/CHANGELOG.md) dokumentiert die Entwicklungsetappen.
+Versionsbezogene Release Notes werden direkt im GitHub-Release erzeugt. Die historische Übersicht im [CHANGELOG](https://github.com/bugtesterdani/Testumgebung/blob/4d841d16e93d636cca5ce81f61feab2c0a9a78d9/CHANGELOG.md) dokumentiert die Entwicklungsetappen.
 
 ## Planung und Softwareversion getrennt halten
 
@@ -69,7 +69,7 @@ Die Notes nennen die gemergten PRs der aufgenommenen Commits seit dem vorherigen
 
 Bodies und Kommentare werden nicht übernommen. Mit `confidential`, `vertraulich`, `private`, `security` oder `security-sensitive` markierte Einträge erscheinen ausschließlich mit ID und einem Hinweis auf ausgeblendeten Inhalt. Ein solches Label macht das Original-Issue im öffentlichen Repository nicht vertraulich; geheime Meldungen benötigen einen privaten Meldeweg.
 
-MSIX-Bundle, Kommandozeile, KI-Paket, Dokumentation, passende Quellen und Lizenznachweise liegen als Anlagen im Release-Entwurf. Ab 1.2.4 liegt die separat ausführbare Entra-Anmeldeanwendung als eigenes Windows-x64-ZIP mit SHA-256-Prüfsumme bei. Ab 1.5.1 wird der Entra-Broker zusätzlich als separates signiertes MSIXBundle für den Standalone-Betrieb bereitgestellt. Das Broker-Bundle verwendet dasselbe Codesignaturzertifikat wie die Hauptanwendung; das ZIP bleibt für den Windows-Dienst verfügbar. Alle Pakete tragen dieselbe Buildversion. Ein veröffentlichter Release-Text wird von einem erneuten Lauf nicht überschrieben. Ohne erfolgreiches MSIX-Bundle beginnt keine neue Planung.
+MSIX-Bundle, Kommandozeile, KI-Paket, Dokumentation, passende Quellen und Lizenznachweise liegen als Anlagen im Release-Entwurf. Ab 1.2.4 liegt die separat ausführbare Entra-Anmeldeanwendung als eigenes Windows-x64-ZIP mit SHA-256-Prüfsumme bei. Ab 1.5.1 wird der Entra-Broker zusätzlich als separates signiertes MSIXBundle für den Standalone-Betrieb bereitgestellt. Das Broker-Bundle verwendet dasselbe Codesignaturzertifikat wie die Hauptanwendung; das ZIP bleibt für den Windows-Dienst verfügbar. Alle Pakete tragen dieselbe Buildversion. Das KI-ZIP wird zusätzlich durch elf einzeln herunterladbare Markdown-Dateien ergänzt (`KI-00_Start` sowie `KI-01` bis `KI-10`); alle sind zusammen mit dem ZIP in `SHA256SUMS.txt` erfasst. Siehe [KI-Anleitung](https://github.com/bugtesterdani/Testumgebung/wiki/ki-testprogramme). Ein veröffentlichter Release-Text wird von einem erneuten Lauf nicht überschrieben. Ohne erfolgreiches MSIX-Bundle beginnt keine neue Planung.
 
 ## Main-Schutz
 

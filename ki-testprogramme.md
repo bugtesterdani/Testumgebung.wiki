@@ -15,10 +15,20 @@ wie das MSIX. Die enthaltene `PACKAGE-INFO.json` nennt die Buildversion;
 Paket mit `docs/ki-testprogramme.md` beginnen. PR- und Main-Buildartefakte enthalten
 das Paket ebenfalls; ältere veröffentlichte Releases werden nicht nachträglich verändert.
 
+Zusätzlich stehen die elf Markdown-Dateien `Testumgebung_X.Y.Z.Build_KI-00_Start.md`
+und `Testumgebung_X.Y.Z.Build_KI-01_…md` bis `KI-10` einzeln zum Download bereit.
+Sie enthalten keine Lizenzunterlagen oder Bilder. Lade zunächst **KI-00 und das
+Altprogramm** hoch. Die KI fordert erforderliche Themenmodule mit genauem
+Dateinamen und Grund an, bevor sie eine Projektdatei erzeugt. Reiche diese in
+derselben Paketversion nach (bei nur einer Datei pro Nachricht nacheinander).
+Falls der KI-Dienst `.md` nicht akzeptiert, benenne die Datei in `.txt` um.
+Das ZIP bleibt unverändert verfügbar; beide Varianten stammen aus demselben
+Publish-Stand und die Markdown-Dateien sind in `SHA256SUMS.txt` erfasst.
+
 ## Dem Modell mitgeben
 
-Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/94005daf4811517fab714885e280fb551bc568a9/docs/ki/bausteinkatalog.json),
-[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/94005daf4811517fab714885e280fb551bc568a9/docs/ki/konvertierungsbeispiel.tproj.json), das alte
+Gib der KI diese Anleitung, [bausteinkatalog.json](https://github.com/bugtesterdani/Testumgebung/blob/4d841d16e93d636cca5ce81f61feab2c0a9a78d9/docs/ki/bausteinkatalog.json),
+[konvertierungsbeispiel.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/4d841d16e93d636cca5ce81f61feab2c0a9a78d9/docs/ki/konvertierungsbeispiel.tproj.json), das alte
 Prüfprogramm und dessen eingebundene Quellen. Der Katalog enthält sämtliche
 aktuellen Bausteintypen, Parameternamen, Standardwerte, Pflichtfelder,
 Auswahlmöglichkeiten und Hinweise direkt aus der Anwendung. Verwende Katalog
@@ -396,7 +406,7 @@ Keine separaten visuellen Koordinaten oder Scratch-Dateien erzeugen. Eine
 Wenn/Dann/Sonst-Vorlage speichert eine lokale Entscheidung über einen
 `wert.setzen`-Schritt, dann zwei bedingte Gruppen. Änderungen am ursprünglichen
 Eingang im Dann-Zweig dürfen nicht den Sonst-Zweig nachträglich aktivieren.
-[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/94005daf4811517fab714885e280fb551bc568a9/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
+[Beispiel im Projektformat](https://github.com/bugtesterdani/Testumgebung/blob/4d841d16e93d636cca5ce81f61feab2c0a9a78d9/docs/beispiele/blockprogrammierung/bloecke.tproj.json)
 und [Bedienung](https://github.com/bugtesterdani/Testumgebung/wiki/visuelle-blockprogrammierung).
 
 Die [Knotenansicht](https://github.com/bugtesterdani/Testumgebung/wiki/knotenansicht) verwendet dieselben strukturierten Gruppen
@@ -405,13 +415,13 @@ Bildschirmpositionen und Zoom sind kein Bestandteil der Projektdatei.
 
 ## LabJack-/RedLab-Ressourcen
 
-Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/94005daf4811517fab714885e280fb551bc568a9/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.
+Für DIO/AIO die bestehenden Analog-/Digital-/Messverlaufsblöcke verwenden. Adapter, Kanalnamen, modellabhängige Anschlüsse und die hardwarefreie DAQ-Nachbildung beschreibt [LabJack/RedLab](https://github.com/bugtesterdani/Testumgebung/wiki/labjack-redlab). Das [DAQ-Beispiel](https://github.com/bugtesterdani/Testumgebung/blob/4d841d16e93d636cca5ce81f61feab2c0a9a78d9/docs/beispiele/daq-demo.tproj.json) enthält einen vollständigen Durchlauf. Keine Hardware-Streamfähigkeiten aus einem skalaren Kanal ableiten.
 
 ## Eigene Werkeroberfläche (HTML)
 
-Die [Vorlage](https://github.com/bugtesterdani/Testumgebung/blob/94005daf4811517fab714885e280fb551bc568a9/docs/beispiele/werkeransicht/standard/index.html) enthält HTML, CSS und
+Die [Vorlage](https://github.com/bugtesterdani/Testumgebung/blob/4d841d16e93d636cca5ce81f61feab2c0a9a78d9/docs/beispiele/werkeransicht/standard/index.html) enthält HTML, CSS und
 JavaScript ohne externe Abhängigkeiten. Die Beispieldatei
-[werkeransicht-demo.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/94005daf4811517fab714885e280fb551bc568a9/docs/beispiele/werkeransicht-demo.tproj.json) enthält
+[werkeransicht-demo.tproj.json](https://github.com/bugtesterdani/Testumgebung/blob/4d841d16e93d636cca5ce81f61feab2c0a9a78d9/docs/beispiele/werkeransicht-demo.tproj.json) enthält
 Programm- und Schrittansicht; das Szenario liefert die Eingaben ohne Prüfplatz.
 
 1. Vorlage in einen Arbeitsordner kopieren, HTML/CSS/JS bearbeiten. Im Browser
