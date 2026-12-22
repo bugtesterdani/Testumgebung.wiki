@@ -24,7 +24,7 @@ Anmelden (oben rechts) mit dem Recht **Entwickeln**. Die Entwickleransicht öffn
 
 Rechtsklick auf einen Schritt, eine Gruppe oder einen Abschnitt markiert zuerst genau diesen Knoten und öffnet das gemeinsame Menü. Das gilt im Ablaufbaum, in der Block-/Grafikansicht und für die dort verfügbaren Aktionen im Debug-Baum. Alternativ öffnet die **Menütaste** oder **Umschalt+F10** das Menü für den ausgewählten Knoten. ESC schließt es, ohne einen Werkerabbruch auszulösen. Eingabefelder behalten ihr normales Text-Kontextmenü.
 
-![Kontextmenü am ausgewählten Ablaufknoten mit Einfügen nach und vor einem Schritt und den Palettenkategorien](https://github.com/bugtesterdani/Testumgebung/raw/abfe8d8dd59d47e1e5648216e78ae4d0f6540711/docs/handbuch/bilder/knoten-kontextmenue.png)
+![Kontextmenü am ausgewählten Ablaufknoten mit Einfügen nach und vor einem Schritt und den Palettenkategorien](https://github.com/bugtesterdani/Testumgebung/raw/dd69199e4d20f3f3a6d2a1ee70410439f5a9f004/docs/handbuch/bilder/knoten-kontextmenue.png)
 
 *Illustration der Menüführung; die tatsächliche Palette richtet sich nach den verfügbaren Bausteinen.*
 

@@ -15,7 +15,7 @@ Die Migration ergänzt ausschließlich den Katalog. Sie verändert keine Prüfer
 
 Nach Aktivierung des Katalogs benötigt jede neue endgültige Freigabe einen Remote-Quellnachweis. Vorhandene Freigaben bleiben auswählbar. Neue Quellpakete benötigen die neue Software auch an den Produktivplätzen; ältere Paketleser können den zusätzlichen Nachweis nicht prüfen.
 
-![Programmquellen und Remote-Entwurf](https://github.com/bugtesterdani/Testumgebung/raw/abfe8d8dd59d47e1e5648216e78ae4d0f6540711/docs/handbuch/bilder/20-programmquellen.png)
+![Programmquellen und Remote-Entwurf](https://github.com/bugtesterdani/Testumgebung/raw/dd69199e4d20f3f3a6d2a1ee70410439f5a9f004/docs/handbuch/bilder/20-programmquellen.png)
 
 ## Git-/SVN-Client und Anmeldung
 
@@ -116,17 +116,17 @@ Eine explizite Platzzuordnung hat Vorrang vor dem zentralen Standard:
 
 Die zentrale Platzkennung lautet `Rechnername/Prüfplatzname`. Zwei Rechner mit gleich benanntem Prüfplatz erhalten dadurch getrennte Zuordnungen. Eine Umbenennung des Rechners ist eine neue Zuordnung. Das Fenster zeigt die zentral gespeicherten Zuordnungen; bearbeitet werden die lokal konfigurierten Plätze.
 
-![Platzzuordnung und lokale Entwicklung](https://github.com/bugtesterdani/Testumgebung/raw/abfe8d8dd59d47e1e5648216e78ae4d0f6540711/docs/handbuch/bilder/21-programmzuordnung.png)
+![Platzzuordnung und lokale Entwicklung](https://github.com/bugtesterdani/Testumgebung/raw/dd69199e4d20f3f3a6d2a1ee70410439f5a9f004/docs/handbuch/bilder/21-programmzuordnung.png)
 
 ## Übernahme und Versionshinweise
 
-Vor jedem neuen Prüfauftrag werden die zentralen Freigaben abgefragt. Eine erneute Freigabe am Produktivplatz ist nicht erforderlich. Ein laufender Auftrag inklusive seiner Seriennummernschleife behält seine Version bis Ende oder Abbruch; es gibt im Katalogbetrieb keinen automatischen Wechsel zwischen zwei Seriennummern desselben Auftrags.
+Vor jedem neuen Prüfauftrag werden die zentralen Freigabemetadaten abgefragt. Nur das ausgewählte Paket wird geöffnet und auf Integrität sowie Ausführungskompatibilität geprüft; inkompatible Freigaben anderer Programme blockieren es nicht. Eine erneute Freigabe am Produktivplatz ist nicht erforderlich. Ein laufender Auftrag inklusive seiner Seriennummernschleife behält seine Version bis Ende oder Abbruch; es gibt im Katalogbetrieb keinen automatischen Wechsel zwischen zwei Seriennummern desselben Auftrags.
 
 Eine feste Version bleibt fest. Existiert eine später freigegebene Version derselben Quelle, erscheint ein Hinweis vor und während der Prüfung, auch in der gemeinsamen Zweiplatzansicht. Andere Branches werden nicht allein wegen ihres Datums als neuer bezeichnet. Bei automatischer Zuordnung zeigt ein laufender älterer Auftrag an, dass die neue Freigabe beim nächsten Auftragsstart übernommen wird.
 
 Die Auftragsauswertung kann weiterhin Programme auswählen. Eine explizite Platzfestsetzung beschränkt auch diese Auswahl und kann nicht durch die Wahl einer anderen Release-Version umgangen werden. Beim eigentlichen Auftragsstart wird die Zuordnung erneut geprüft.
 
-Bereits vollständig geprüfte Paketbytes werden während der laufenden Anwendung nach Paket-Hash und Ablage zwischengespeichert. Bei einem vorübergehenden Abruffehler können diese erneut verwendet werden; beschädigte neu gelieferte Bytes werden nicht durch den Cache verdeckt. Nach einem vollständigen Neustart ist die zentrale Ablage für die erste Zuordnungsprüfung erforderlich.
+Datenbankpakete werden nach erfolgreicher Integritätsprüfung lokal im Benutzerprofil (`%LOCALAPPDATA%\Testumgebung\ReleasePackageCache`) zwischengespeichert. Der Cache kann bei geschlossener Anwendung gelöscht werden; beim nächsten Start eines gewählten Programms wird dessen Paket bei Bedarf erneut geladen. Beim Start wird die aktuelle Freigabezuordnung aus der zentralen Ablage ermittelt. Stimmt der SHA-256 der lokalen Paketbytes genau mit dem zentralen Paket-Hash überein, wird die lokale Kopie verwendet; Dateigröße, Zeitstempel und Versionsname sind keine Prüfkriterien. Fehlt die Kopie oder weicht ihr Hash ab, wird das ausgewählte Paket neu geladen und geprüft. Die Laufzeitprüfung bleibt verbindlich. Entwicklungsprüfung und ausdrückliche Freigabe greifen weiterhin auf die zentrale Ablage zu. Nach einem vollständigen Neustart ist die zentrale Ablage für die erste Zuordnungsprüfung erforderlich.
 
 Release-ID, Paket-SHA256 und Quellrevision werden dem technischen Anwendungsnachweis des Prüfergebnisses hinzugefügt und mit den vorhandenen Ergebnisdatei-/Datenbankwegen gespeichert. Die endgültigen Paketbytes bleiben in der Release-Ablage archiviert.
 
@@ -145,4 +145,4 @@ Reale Datenbankserver und betriebliche Repository-Anmeldung müssen zusätzlich 
 
 `build/coverage.ps1` richtet bei fehlendem `TESTUMGEBUNG_SVN_TEST_CLIENT` automatisch den Testclient SVN 1.15.0 unter `artifacts/tools/svn-tests/1.15.0` ein. Das Archiv wird vor dem Entpacken gegen die fest hinterlegte SHA-256-Prüfsumme geprüft. Auch bei vorhandenem Cache werden die Programme aus dem verifizierten Archiv neu entpackt und ihre Versionen geprüft. Download- oder Prüffehler brechen den Qualitätslauf ab; der SVN-Test wird dort nicht stillschweigend ausgelassen.
 
-Ein ausdrücklich gesetzter Testclient bleibt verwendbar. Direkte `dotnet test`-Aufrufe ohne Clientvariable überspringen weiterhin den SVN-Integrationstest mit ausgewiesenem Grund. Die Variable wird nach dem Qualitätslauf auf ihren ursprünglichen Wert zurückgesetzt. Das Testwerkzeug ist kein Bestandteil der produktiven Installation; seine Original-Lizenzhinweise sind im [Lizenzverzeichnis](https://github.com/bugtesterdani/Testumgebung/blob/abfe8d8dd59d47e1e5648216e78ae4d0f6540711/licenses/third-party/svn-tests/1.15.0/NOTICE.md) hinterlegt.
+Ein ausdrücklich gesetzter Testclient bleibt verwendbar. Direkte `dotnet test`-Aufrufe ohne Clientvariable überspringen weiterhin den SVN-Integrationstest mit ausgewiesenem Grund. Die Variable wird nach dem Qualitätslauf auf ihren ursprünglichen Wert zurückgesetzt. Das Testwerkzeug ist kein Bestandteil der produktiven Installation; seine Original-Lizenzhinweise sind im [Lizenzverzeichnis](https://github.com/bugtesterdani/Testumgebung/blob/dd69199e4d20f3f3a6d2a1ee70410439f5a9f004/licenses/third-party/svn-tests/1.15.0/NOTICE.md) hinterlegt.
