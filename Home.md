@@ -87,6 +87,7 @@ Diese Seiten werden automatisch aus `docs/` im Hauptrepository erzeugt. Änderun
 - [Portable Python-Laufzeit](https://github.com/bugtesterdani/Testumgebung/wiki/portable-python)
 - [Aufrufenden Prüfplatz im Prüfprogramm auslesen](https://github.com/bugtesterdani/Testumgebung/wiki/pruefplatzvariable)
 - [Prüfprogramm aus Releases in den Ablaufeditor laden](https://github.com/bugtesterdani/Testumgebung/wiki/pruefprogramm-aus-releases-laden)
+- [HTML-Werkeransicht über RDP: Offline-Freischaltung](https://github.com/bugtesterdani/Testumgebung/wiki/rdp-operator-lizenz)
 - [Releases über GitHub-Issues und Pull Requests](https://github.com/bugtesterdani/Testumgebung/wiki/release-ablauf)
 - [Release R10: 1.4.1](https://github.com/bugtesterdani/Testumgebung/wiki/release-r10-1.4.1)
 - [Release R11: 1.4.2](https://github.com/bugtesterdani/Testumgebung/wiki/release-r11-1.4.2)
