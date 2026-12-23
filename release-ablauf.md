@@ -1,6 +1,6 @@
 # Releases über GitHub-Issues und Pull Requests
 
-Versionsbezogene Release Notes werden direkt im GitHub-Release erzeugt. Die historische Übersicht im [CHANGELOG](https://github.com/bugtesterdani/Testumgebung/blob/6dc970c0d1f67e91131bed16aee01f02c984c523/CHANGELOG.md) dokumentiert die Entwicklungsetappen.
+Versionsbezogene Release Notes werden direkt im GitHub-Release erzeugt. Die historische Übersicht im [CHANGELOG](https://github.com/bugtesterdani/Testumgebung/blob/ecfcb2c21b4e7a9c3132f8202678e8526a388096/CHANGELOG.md) dokumentiert die Entwicklungsetappen.
 
 ## Planung und Softwareversion getrennt halten
 
